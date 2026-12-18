@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite these reference datasets, please cite China Medical Care using the metadata below."
+title: "China Medical Benchmarks 2026: Partner Hospital Network & 4-Tier Public/International Fee Schedules"
+type: dataset
+version: "2026.12"
+date-released: "2026-12-18"
+license: "CC-BY-4.0"
+url: "https://www.chinamedical.care/open-data"
+repository-code: "https://github.com/ChinaMedicalCare/china-medical-benchmarks-2026"
+authors:
+  - name: "China Medical Care"
+    website: "https://www.chinamedical.care"
+    email: "care@chinamedical.care"
+  - family-names: "Zhu"
+    given-names: "Wenhao"
+    affiliation: "China Medical Care (Shenzhen Clinical Research Technology Co., Ltd.)"
+keywords:
+  - china medical care
+  - china hospital fees
+  - cross-border healthcare
+  - medical tourism china
+  - grade 3a hospitals
+  - precision oncology

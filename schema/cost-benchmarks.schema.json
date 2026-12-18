@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "China Medical Cost Benchmarks (4-Tier Public vs VIP/IMC/Private, 2026)",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "license",
+    "currency",
+    "verified_at",
+    "procedures"
+  ],
+  "properties": {
+    "dataset": {
+      "const": "china-medical-cost-benchmarks-4tier-2026"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "currency": {
+      "const": "CNY"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "medical_disclaimer": {
+      "type": "string"
+    },
+    "procedures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "procedure_en",
+          "procedure_zh",
+          "tiers_cny"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "procedure_en": {
+            "type": "string"
+          },
+          "procedure_zh": {
+            "type": "string"
+          },
+          "city_specific_standard": {
+            "type": "boolean"
+          },
+          "tiers_cny": {
+            "type": "object",
+            "required": [
+              "public_standard",
+              "public_vip",
+              "public_imc",
+              "private_intl"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

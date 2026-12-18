@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "China Medical Care — Verified Partner Hospitals Dataset",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "license",
+    "verified_at",
+    "total_hospitals",
+    "hospitals"
+  ],
+  "properties": {
+    "dataset": {
+      "const": "china-partner-hospitals-network"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "medical_disclaimer": {
+      "type": "string"
+    },
+    "total_hospitals": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "joint_precision_ward_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hospitals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "url",
+          "name_en",
+          "name_zh",
+          "city_en",
+          "grade_en",
+          "has_precision_ward",
+          "verify_status"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "city_en": {
+            "type": "string"
+          },
+          "province_en": {
+            "type": "string"
+          },
+          "region_code": {
+            "type": "string"
+          },
+          "grade_en": {
+            "type": "string"
+          },
+          "hospital_type": {
+            "type": "string"
+          },
+          "founded_year": {
+            "type": "string"
+          },
+          "has_precision_ward": {
+            "type": "boolean"
+          },
+          "ward_type": {
+            "type": "string"
+          },
+          "ward_opened_at": {
+            "type": "string"
+          },
+          "specialties_en": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "technical_highlights_en": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "official_site": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "longitude": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "verify_status": {
+            "enum": [
+              "verified",
+              "pending"
+            ]
+          },
+          "pricing_note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
