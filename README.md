@@ -28,6 +28,7 @@ Open-access reference datasets for **cross-border healthcare coordination in mai
 - Hugging Face Dataset (CC-BY-4.0): https://huggingface.co/datasets/ChinaMedicalCare/china-medical-benchmarks-2026
 - Zotero Public Regulatory Group: https://www.zotero.org/groups/6803720/chinamedicalcare
 - Glama MCP Directory Listing: https://glama.ai/mcp/servers/ChinaMedicalCare/chinamedical-mcp
+- Official MCP Registry (`care.chinamedical/mcp` v1.0.0): https://registry.modelcontextprotocol.io/v0.1/servers/care.chinamedical%2Fmcp/versions/latest
 - 4-Tier Cost Estimator: https://www.chinamedical.care/tools/cost-estimator
 - Read-only Public REST APIs: https://www.chinamedical.care/openapi.json
 - Read-only MCP Server: https://www.chinamedical.care/mcp
