@@ -4,6 +4,7 @@ title: "China Medical Benchmarks 2026: Partner Hospital Network & 4-Tier Public/
 type: dataset
 version: "2026.12"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25366919"
 license: "CC-BY-4.0"
 url: "https://www.chinamedical.care/open-data"
 repository-code: "https://github.com/ChinaMedicalCare/china-medical-benchmarks-2026"

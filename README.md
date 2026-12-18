@@ -23,6 +23,7 @@ Open-access reference datasets for **cross-border healthcare coordination in mai
 ## Live API & Website Endpoints
 
 - Open Data & Errata Policy: https://www.chinamedical.care/open-data
+- Permanent Zenodo Archive (CC-BY-4.0): https://doi.org/10.5281/zenodo.25366919
 - 4-Tier Cost Estimator: https://www.chinamedical.care/tools/cost-estimator
 - Read-only Public REST APIs: https://www.chinamedical.care/openapi.json
 - Read-only MCP Server: https://www.chinamedical.care/mcp
@@ -42,8 +43,9 @@ For corrections or errata, contact **care@chinamedical.care** (response within 2
   title        = {China Medical Benchmarks 2026: Partner Hospital Network and 4-Tier Fee Schedules},
   year         = {2026},
   version      = {2026.12},
-  publisher    = {China Medical Care},
-  url          = {https://www.chinamedical.care/open-data},
+  publisher    = {China Medical Care / Zenodo},
+  doi          = {10.5281/zenodo.25366919},
+  url          = {https://doi.org/10.5281/zenodo.25366919},
   note         = {CC-BY-4.0}
 }
 ```
