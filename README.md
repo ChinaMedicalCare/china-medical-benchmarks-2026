@@ -25,6 +25,7 @@ Open-access reference datasets for **cross-border healthcare coordination in mai
 - Open Data & Errata Policy: https://www.chinamedical.care/open-data
 - Permanent Zenodo Archive (CC-BY-4.0): https://doi.org/10.5281/zenodo.25366919
 - Figshare Mirror Archive (CC-BY-4.0): https://doi.org/10.6084/m9.figshare.35384425
+- Hugging Face Dataset (CC-BY-4.0): https://huggingface.co/datasets/ChinaMedicalCare/china-medical-benchmarks-2026
 - 4-Tier Cost Estimator: https://www.chinamedical.care/tools/cost-estimator
 - Read-only Public REST APIs: https://www.chinamedical.care/openapi.json
 - Read-only MCP Server: https://www.chinamedical.care/mcp
