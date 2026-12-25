@@ -1,0 +1,200 @@
+{
+  "dataset": "china-precision-oncology-platforms",
+  "version": "2026.12",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/precision-medicine",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "total_platforms": 4,
+  "platforms": [
+    {
+      "slug": "szc-mini",
+      "order": 1,
+      "url": "https://www.chinamedical.care/precision-medicine",
+      "name": {
+        "en": "SZC mini Tumour Model",
+        "zh": "SZC mini 肿瘤模型",
+        "ar": "نموذج SZC mini للأورام",
+        "ru": "Опухолевая модель SZC mini"
+      },
+      "brief": {
+        "en": "High throughput, fast model build-out and low cost per assay.",
+        "zh": "通量高、建模速度快、单次检测成本低。",
+        "ar": "إنتاجية عالية وسرعة في بناء النموذج وتكلفة منخفضة لكل فحص.",
+        "ru": "Высокая производительность, быстрое создание модели и низкая стоимость одного исследования."
+      },
+      "model_type": "in-vitro",
+      "advantages": {
+        "en": [
+          "High throughput",
+          "Fast model build-out",
+          "Low cost per assay"
+        ],
+        "zh": [
+          "通量高",
+          "建模速度快",
+          "成本低"
+        ],
+        "ar": [
+          "إنتاجية عالية",
+          "سرعة في بناء النموذج",
+          "تكلفة منخفضة"
+        ],
+        "ru": [
+          "Высокая производительность",
+          "Быстрое создание модели",
+          "Низкая стоимость одного исследования"
+        ]
+      },
+      "applicable_scope": {
+        "en": "Chemotherapy and targeted agents",
+        "zh": "化疗药、靶向药",
+        "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة",
+        "ru": "Химиотерапевтические и таргетные препараты"
+      },
+      "related_products": [
+        "P01",
+        "S01"
+      ],
+      "pricing_note": "Contact to confirm"
+    },
+    {
+      "slug": "pdo-3d",
+      "order": 2,
+      "url": "https://www.chinamedical.care/precision-medicine",
+      "name": {
+        "en": "3D-Bioprinted Tumour Organoid (PDO)",
+        "zh": "3D-bioprinting 3D 肿瘤模型（类器官 PDO）",
+        "ar": "نموذج ثلاثي الأبعاد للأورام بالطباعة الحيوية (عُضيّات PDO)",
+        "ru": "Опухолевый органоид, созданный методом 3D-биопечати (PDO)"
+      },
+      "brief": {
+        "en": "Fast build-out, suitable for all solid tumour types.",
+        "zh": "建模速度快，适用于各类实体肿瘤。",
+        "ar": "سرعة في بناء النموذج، ويصلح لجميع أنواع الأورام الصلبة.",
+        "ru": "Быстрое создание модели, подходит для всех типов солидных опухолей."
+      },
+      "model_type": "in-vitro",
+      "advantages": {
+        "en": [
+          "Fast build-out",
+          "3D bioprinted"
+        ],
+        "zh": [
+          "建模速度快",
+          "3D 生物打印"
+        ],
+        "ar": [
+          "سرعة في بناء النموذج",
+          "طباعة حيوية ثلاثية الأبعاد"
+        ],
+        "ru": [
+          "Быстрое создание модели",
+          "3D-биопечать"
+        ]
+      },
+      "applicable_scope": {
+        "en": "Chemotherapy and targeted agents",
+        "zh": "化疗药、靶向药",
+        "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة",
+        "ru": "Химиотерапевтические и таргетные препараты"
+      },
+      "related_products": [
+        "P02",
+        "S02"
+      ],
+      "pricing_note": "Contact to confirm"
+    },
+    {
+      "slug": "pdx-3d",
+      "order": 3,
+      "url": "https://www.chinamedical.care/precision-medicine",
+      "name": {
+        "en": "3D-Bioprinted PDX Mouse Model",
+        "zh": "3D-bioprinting PDX 小鼠模型",
+        "ar": "نموذج PDX الفأري بالطباعة الحيوية ثلاثية الأبعاد",
+        "ru": "PDX-модель на мышах, созданная методом 3D-биопечати"
+      },
+      "brief": {
+        "en": "In-vivo validation platform with fast build-out.",
+        "zh": "体内验证平台，建模速度快。",
+        "ar": "منصة تحقّق داخل الجسم مع سرعة في بناء النموذج.",
+        "ru": "Платформа валидации in vivo с быстрым созданием модели."
+      },
+      "model_type": "in-vivo",
+      "advantages": {
+        "en": [
+          "Fast build-out",
+          "In-vivo validation"
+        ],
+        "zh": [
+          "建模速度快",
+          "体内验证"
+        ],
+        "ar": [
+          "سرعة في بناء النموذج",
+          "تحقّق داخل الجسم"
+        ],
+        "ru": [
+          "Быстрое создание модели",
+          "Валидация in vivo"
+        ]
+      },
+      "applicable_scope": {
+        "en": "Chemotherapy, targeted agents and immunosuppressants",
+        "zh": "化疗药、靶向药、免疫抑制剂",
+        "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة، مثبّطات المناعة",
+        "ru": "Химиотерапевтические, таргетные препараты и иммуносупрессанты"
+      },
+      "related_products": [
+        "S03"
+      ],
+      "pricing_note": "Contact to confirm"
+    },
+    {
+      "slug": "hu-pdx",
+      "order": 4,
+      "url": "https://www.chinamedical.care/precision-medicine",
+      "name": {
+        "en": "Humanised Immune PDX Mouse Model",
+        "zh": "免疫人源化 PDX 小鼠模型",
+        "ar": "نموذج PDX الفأري المُؤنسَن مناعيًا",
+        "ru": "Гуманизированная иммунная PDX-модель на мышах"
+      },
+      "brief": {
+        "en": "Designed for immunotherapy and immune cell therapy evaluation.",
+        "zh": "面向免疫治疗药物与免疫细胞疗法评估。",
+        "ar": "مخصّص لتقييم أدوية العلاج المناعي والعلاج بالخلايا المناعية.",
+        "ru": "Предназначена для оценки иммунотерапии и терапии иммунными клетками."
+      },
+      "model_type": "in-vivo",
+      "advantages": {
+        "en": [
+          "Built for immunotherapy evaluation"
+        ],
+        "zh": [
+          "适用于免疫治疗药物"
+        ],
+        "ar": [
+          "مناسب لأدوية العلاج المناعي"
+        ],
+        "ru": [
+          "Создана для оценки иммунотерапии"
+        ]
+      },
+      "applicable_scope": {
+        "en": "Immunosuppressants and immune cell therapies",
+        "zh": "免疫抑制剂、免疫细胞疗法",
+        "ar": "مثبّطات المناعة، العلاج بالخلايا المناعية",
+        "ru": "Иммуносупрессанты и терапия иммунными клетками"
+      },
+      "related_products": [
+        "S04",
+        "S05"
+      ],
+      "pricing_note": "Contact to confirm"
+    }
+  ]
+}

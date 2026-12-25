@@ -1,0 +1,274 @@
+{
+  "dataset": "china-medical-city-profiles",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/treating-in-china-book",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "note": "City profiles describe medical landscapes and practical conditions, not named hospitals as recommendations. Named institutions in the book are landmarks, not endorsements.",
+    "cities": [
+      {
+        "id": "beijing",
+        "name_en": "Beijing",
+        "name_cn": "北京",
+        "why_come": "The deepest concentration of specialist referral centres in the country, particularly for neurology, neurosurgery, cardiac surgery, ophthalmology and ENT, plus national-level research institutions.",
+        "strengths": [
+          "Neurology",
+          "Neurosurgery",
+          "Cardiac surgery",
+          "Ophthalmology",
+          "ENT"
+        ],
+        "landscape": "Large public tertiary hospitals are national referral centres, so outpatient queues are the worst in China. Expect appointments booked well in advance and busy international departments. Three categories: generalist teaching giants with international medical services; single-specialty national centres; and smaller foreign-invested or international clinics better for primary care and straightforward procedures.",
+        "language": "English in international departments and foreign-invested clinics. Russian is present but thinner than in the northeast. Outside those settings, assume Chinese only.",
+        "practical_notes": [
+          "Winter air quality between December and February is a genuine consideration for respiratory and cardiac patients; check the daily index",
+          "The city is large enough that 'near the hospital' and 'near the centre' are different decisions",
+          "Morning traffic around large hospitals is severe; proximity to the specific hospital matters more here than in most cities"
+        ],
+        "cost_note": "Not stated separately; coastal-tier pricing.",
+        "source_sections": [
+          "c46.0"
+        ]
+      },
+      {
+        "id": "shanghai",
+        "name_en": "Shanghai",
+        "name_cn": "上海",
+        "why_come": "The broadest English-language medical infrastructure in mainland China, very strong tertiary hospitals, and the country's most established particle therapy centre.",
+        "strengths": [
+          "English-language medical infrastructure",
+          "Cancer",
+          "Thoracic surgery",
+          "Neurosurgery",
+          "Dermatology",
+          "Proton and heavy-ion therapy"
+        ],
+        "landscape": "Large general hospitals in the central districts with long-established international departments; specialty centres for cancer, thoracic surgery, neurosurgery and dermatology; a proton and heavy-ion centre on the southern outskirts; foreign-invested hospitals in the western and eastern districts that direct-bill most international insurers.",
+        "language": "English is workable in more settings than anywhere else in the country, including some standard outpatient departments. Russian and Arabic are available through agencies but not through hospitals.",
+        "practical_notes": [
+          "Summer is hot and humid, which matters for wound care and for anyone walking between buildings",
+          "The city is genuinely walkable in the centre, which is unusual in China and useful during recovery",
+          "Transport is the easiest in China for a foreigner: bilingual signage, extensive metro, metered taxis"
+        ],
+        "cost_note": "Not stated separately; coastal-tier pricing. Central districts are expensive; the western hospital cluster is more practical for inpatient care.",
+        "source_sections": [
+          "c47.0"
+        ]
+      },
+      {
+        "id": "guangzhou",
+        "name_en": "Guangzhou",
+        "name_cn": "广州",
+        "why_come": "Southern China's strongest concentration of cancer and transplant surgery, and the best Arabic-language support in the country for readers from the Middle East and Africa.",
+        "strengths": [
+          "Cancer surgery",
+          "Transplant surgery",
+          "Arabic-language support"
+        ],
+        "landscape": "Dominated by two large teaching hospital systems and a dedicated cancer centre among the largest in Asia. A substantial Arab trading community means Arabic-speaking interpreters, halal restaurants and Middle Eastern groceries are available in a way they are not in Beijing or Shanghai.",
+        "language": "Mandarin and Cantonese; English in international departments; Arabic through community interpreters and agencies (verify medical vocabulary); Russian is scarce.",
+        "practical_notes": [
+          "Subtropical climate: hot, humid and wet for much of the year; affects wound healing and mobility",
+          "Dengue and other mosquito-borne illness are seasonal concerns",
+          "Heat and humidity affect dressings, which may need changing more often in summer"
+        ],
+        "cost_note": "Not stated separately; southern coastal pricing.",
+        "source_sections": [
+          "c48.0"
+        ]
+      },
+      {
+        "id": "shenzhen",
+        "name_en": "Shenzhen",
+        "name_cn": "深圳",
+        "why_come": "A younger city with a smaller but well-funded hospital sector, including a university-affiliated hospital run to Hong Kong standards.",
+        "strengths": [
+          "Straightforward care",
+          "Hong Kong-standard hospital experience"
+        ],
+        "landscape": "Smaller and newer than Guangzhou. The Hong Kong-standard university-affiliated hospital is the closest thing in mainland China to a Western-style public hospital experience. Better for straightforward care, worse for rare or complex conditions. High-speed rail connects to Guangzhou in about half an hour.",
+        "language": "Mandarin and Cantonese; English in international departments; Russian scarce.",
+        "practical_notes": [
+          "The city is spread out; 'near the hospital' matters more than 'near the centre'",
+          "Subtropical climate, hot and humid for much of the year"
+        ],
+        "cost_note": "Not stated separately; serviced apartments at reasonable rates by coastal-city standards.",
+        "source_sections": [
+          "c48.0"
+        ]
+      },
+      {
+        "id": "chengdu",
+        "name_en": "Chengdu",
+        "name_cn": "成都",
+        "why_come": "One hospital system is among the largest in the world by patient volume and has genuine depth across almost every specialty, at prices materially below the coastal cities.",
+        "strengths": [
+          "Broad specialist depth",
+          "Complex surgery at lower cost"
+        ],
+        "landscape": "Dominated by a single vast teaching hospital system that functions as the referral centre for western China. Its international department is smaller than Shanghai's but functional. A serious option for a complex surgical problem at a lower cost.",
+        "language": "English in international departments and limited elsewhere. Russian is scarce. Interpreters are cheaper here than in Beijing or Shanghai.",
+        "practical_notes": [
+          "Food is genuinely spicy; hospital diets are not. Dietary restrictions need planning",
+          "Summer is hot and humid; winter is damp and unheated indoors",
+          "The city is flat and walkable, which makes it easier on foot than Chongqing"
+        ],
+        "cost_note": "Prices materially below the coastal cities; interpreters cheaper.",
+        "source_sections": [
+          "c49.0"
+        ]
+      },
+      {
+        "id": "chongqing",
+        "name_en": "Chongqing",
+        "name_cn": "重庆",
+        "why_come": "A separate municipality with its own large teaching hospitals, strong in burns, trauma and orthopaedics, and generally cheaper again than Chengdu.",
+        "strengths": [
+          "Burns",
+          "Trauma",
+          "Orthopaedics"
+        ],
+        "landscape": "Large teaching hospitals, generally cheaper than Chengdu. High-speed rail connects the two cities in about an hour.",
+        "language": "English in international departments and limited elsewhere; Russian scarce.",
+        "practical_notes": [
+          "The terrain is steep: a two-kilometre walk on a map can involve ten flights of stairs",
+          "A wheelchair user needs a companion and a verified step-free route from the street to the room",
+          "Do not book a hotel whose entrance is up a stairway"
+        ],
+        "cost_note": "Generally cheaper than Chengdu.",
+        "source_sections": [
+          "c49.0"
+        ]
+      },
+      {
+        "id": "hainan_boao",
+        "name_en": "Hainan / Boao Lecheng",
+        "name_cn": "海南博鳌乐城",
+        "why_come": "One specific reason: access to drugs and devices approved overseas but not yet approved in mainland China, under the Boao Lecheng pilot policy.",
+        "strengths": [
+          "Overseas-approved drugs and devices not yet approved in mainland China"
+        ],
+        "landscape": "A designated pilot zone on Hainan island where medical institutions may use drugs and devices with overseas approval but no Chinese approval, under defined conditions and oversight. It is not a general hospital destination: the range of services is narrower, complex surgery is limited, and the process has its own paperwork, approvals and timing uncertainty.",
+        "language": "Thinner than the mainland coastal cities. Russian is well established in the southern resort areas but not necessarily in the hospital.",
+        "practical_notes": [
+          "Ask in writing before travelling: is the specific product available now and under what approval; who applies and how long; what happens if approval is refused after arrival; who supervises treatment and what the complication escalation route is",
+          "Do not come to Hainan for general care that could be received in Shanghai or Guangzhou with less uncertainty",
+          "Sun, heat and typhoon season roughly June to November"
+        ],
+        "cost_note": "Not stated separately; medical-tourism facilities and hotels are purpose-built.",
+        "source_sections": [
+          "c50.0"
+        ]
+      },
+      {
+        "id": "hangzhou",
+        "name_en": "Hangzhou",
+        "name_cn": "杭州",
+        "why_come": "Two large university hospital systems, strong in hepatobiliary surgery, transplantation and oncology, in a city that is unusually pleasant to recover in.",
+        "strengths": [
+          "Hepatobiliary surgery",
+          "Transplantation",
+          "Oncology"
+        ],
+        "landscape": "An hour from Shanghai by high-speed rail, which makes it a practical alternative when Shanghai's appointment queues are long.",
+        "language": "Not stated separately; expect English in international departments only.",
+        "practical_notes": [
+          "Practical alternative when Shanghai queues are long"
+        ],
+        "cost_note": "Not stated separately.",
+        "source_sections": [
+          "c51.1"
+        ]
+      },
+      {
+        "id": "xian",
+        "name_en": "Xi'an",
+        "name_cn": "西安",
+        "why_come": "The referral centre for northwest China, with particular strength in orthopaedics, trauma and digestive surgery.",
+        "strengths": [
+          "Orthopaedics",
+          "Trauma",
+          "Digestive surgery"
+        ],
+        "landscape": "Cheaper than the coast, and considerably less English.",
+        "language": "Considerably less English than the coast.",
+        "practical_notes": [
+          "The general rule for any second-tier city: the medicine may be excellent and the coordination for foreigners will be thin; budget for a full-time interpreter"
+        ],
+        "cost_note": "Cheaper than the coast.",
+        "source_sections": [
+          "c51.1"
+        ]
+      },
+      {
+        "id": "kunming",
+        "name_en": "Kunming",
+        "name_cn": "昆明",
+        "why_come": "The referral centre for southwest China, with strengths in cardiothoracic surgery and, given its position, tropical and infectious disease.",
+        "strengths": [
+          "Cardiothoracic surgery",
+          "Tropical and infectious disease"
+        ],
+        "landscape": "Useful if combining treatment with travel in the region.",
+        "language": "Not stated separately; expect limited English.",
+        "practical_notes": [
+          "Coordination for foreigners will be thin; budget for a full-time interpreter"
+        ],
+        "cost_note": "Not stated separately.",
+        "source_sections": [
+          "c51.1"
+        ]
+      },
+      {
+        "id": "tianjin",
+        "name_en": "Tianjin",
+        "name_cn": "天津",
+        "why_come": "A specialist cancer hospital and a national haematology institute that is a genuine referral centre for leukaemia and bone marrow transplantation.",
+        "strengths": [
+          "Cancer",
+          "Haematology",
+          "Leukaemia",
+          "Bone marrow transplantation"
+        ],
+        "landscape": "Specialist referral centres rather than a broad international-patient infrastructure.",
+        "language": "Not stated separately; expect limited English.",
+        "practical_notes": [
+          "Coordination for foreigners will be thin; budget for a full-time interpreter"
+        ],
+        "cost_note": "Not stated separately.",
+        "source_sections": [
+          "c51.1"
+        ]
+      },
+      {
+        "id": "wuhan",
+        "name_en": "Wuhan",
+        "name_cn": "武汉",
+        "why_come": "Two large teaching hospital systems with strong cardiology and a national reputation in respiratory medicine.",
+        "strengths": [
+          "Cardiology",
+          "Respiratory medicine"
+        ],
+        "landscape": "Large teaching hospital systems; not described as an international-patient hub.",
+        "language": "Not stated separately; expect limited English.",
+        "practical_notes": [
+          "Coordination for foreigners will be thin; budget for a full-time interpreter"
+        ],
+        "cost_note": "Not stated separately.",
+        "source_sections": [
+          "c51.1"
+        ]
+      }
+    ],
+    "general_rule": "Choose the city by the specialty, not by the skyline. Shanghai for the least friction, Beijing for referral depth, Guangzhou for cancer surgery and Arabic support, Chengdu for scale and cost, Hainan only for the drug-access mechanism. For any second-tier city, budget for a full-time interpreter and expect to do more of the navigation yourself.",
+    "source_sections": [
+      "c51.1"
+    ]
+  }
+}

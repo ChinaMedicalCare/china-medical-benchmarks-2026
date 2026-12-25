@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "China Medical Care — Precision Oncology Tumour Model Platforms",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "license",
+    "verified_at",
+    "total_platforms",
+    "platforms"
+  ],
+  "properties": {
+    "dataset": {
+      "const": "china-precision-oncology-platforms"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "medical_disclaimer": {
+      "type": "string"
+    },
+    "total_platforms": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "url",
+          "name",
+          "model_type",
+          "applicable_scope",
+          "pricing_note"
+        ]
+      }
+    }
+  }
+}

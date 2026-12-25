@@ -1,0 +1,237 @@
+{
+  "dataset": "china-medical-visa-routes",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/china-medical-visa",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "collected": "2026",
+    "confidence": "medium",
+    "note": "There is no visa category named 'medical treatment', but there is an explicit published medical route: the S visa family. S2 covers stays up to 180 days; S1 covers longer stays. Both are for 'other private matters' and are expressly documented as covering treatment in China. Visa-free lists, permitted stay lengths and transit rules change with little notice and differ by nationality and port of entry. Always check the Chinese visa application centre serving your country and the National Immigration Administration for your specific passport.",
+    "nationality_scope": "*",
+    "nationality_note": "This book does not set out nationality-specific rules. The route logic below applies generally; the visa-free route depends entirely on whether your nationality is on the current list.",
+    "routes": [
+      {
+        "id": "S2",
+        "name_en": "S2 — short-term private affairs",
+        "permitted_stay": "Up to 180 days",
+        "purpose_on_record": "Medical treatment, if documented",
+        "practical_use": "The correct route for most treatment trips.",
+        "conditions": {
+          "purpose": [
+            "medical_treatment",
+            "accompanying",
+            "checkup",
+            "tcm"
+          ],
+          "duration_days_max": 180,
+          "has_invitation": true
+        },
+        "strengths": [
+          "The permitted stay matches a treatment course",
+          "Puts the actual purpose on your visa record, which matters when applying to extend or when explaining a long absence to an insurer or employer"
+        ],
+        "source_sections": [
+          "c8.1",
+          "c8.2"
+        ]
+      },
+      {
+        "id": "S1",
+        "name_en": "S1 — long-term private affairs",
+        "permitted_stay": "Over 180 days, converted to a residence permit",
+        "purpose_on_record": "Medical treatment, if documented",
+        "practical_use": "Long courses: oncology, rehabilitation, extended recovery.",
+        "conditions": {
+          "purpose": [
+            "medical_treatment",
+            "accompanying",
+            "checkup",
+            "tcm"
+          ],
+          "duration_days_min": 181,
+          "has_invitation": true
+        },
+        "post_entry": "You must apply for a residence permit within 30 days of entry at the exit-entry administration in the city where you are staying, on the basis of the hospital's documents. The residence permit, not the visa, allows you to remain for treatment. Miss the 30-day window and you are in an irregular position that is expensive and slow to fix.",
+        "when_to_choose": "A cancer course running four to six months, major reconstructive surgery with a long rehabilitation tail, or a condition where the treating team cannot say at the outset how many cycles will be needed. If there is a realistic chance your stay exceeds 180 days, apply for S1 from the beginning rather than trying to convert an S2 later.",
+        "source_sections": [
+          "c8.1",
+          "c8.4"
+        ]
+      },
+      {
+        "id": "L",
+        "name_en": "L — tourist",
+        "permitted_stay": "Typically 30 days, sometimes more",
+        "purpose_on_record": "Tourism",
+        "practical_use": "Commonly used in practice for short, self-funded trips; leaves no medical purpose on record.",
+        "conditions": {
+          "purpose": [
+            "medical_treatment",
+            "checkup"
+          ],
+          "duration_days_max": 30,
+          "has_invitation": false
+        },
+        "risks": [
+          "Treatment running longer than the permitted stay",
+          "Needing an extension or residence permit, where the purpose on your record matters",
+          "Needing to demonstrate to an insurer, employer or school that you were abroad for medical reasons"
+        ],
+        "acceptable_when": "A short, self-funded diagnostic trip of two or three weeks; the mismatch rarely causes a problem.",
+        "source_sections": [
+          "c8.1",
+          "c8.7"
+        ]
+      },
+      {
+        "id": "M",
+        "name_en": "M — business",
+        "permitted_stay": "Typically 30–90 days",
+        "purpose_on_record": "Commercial activity",
+        "practical_use": "Only appropriate if there is a genuine business element.",
+        "conditions": {
+          "purpose": [
+            "medical_treatment"
+          ],
+          "duration_days_max": 90,
+          "genuine_business_element": true
+        },
+        "source_sections": [
+          "c8.1"
+        ]
+      },
+      {
+        "id": "visa_free",
+        "name_en": "Visa-free / transit visa-free",
+        "permitted_stay": "Short, fixed, not extendable",
+        "purpose_on_record": "None",
+        "practical_use": "Diagnostic trips of a week or two, if your nationality qualifies.",
+        "conditions": {
+          "purpose": [
+            "medical_treatment",
+            "checkup"
+          ],
+          "duration_days_max": 14,
+          "nationality_qualifies": true
+        },
+        "risks": [
+          "Not extendable",
+          "No medical purpose on record",
+          "Eligibility depends on nationality, port of entry and current policy"
+        ],
+        "source_sections": [
+          "c8.1"
+        ]
+      }
+    ],
+    "s2_document_set": {
+      "from_hospital_in_china": [
+        {
+          "id": "invitation_letter",
+          "item": "Invitation letter on hospital letterhead",
+          "must_contain": [
+            "Applicant: full name, sex, date of birth, passport number",
+            "Visit: purpose, arrival and departure dates, location, source of funds",
+            "Inviting institution: hospital name, telephone, address, and signature of the responsible person"
+          ]
+        },
+        {
+          "id": "admission_certificate",
+          "item": "Admission certificate or certificate of intended admission (住院证明 / 拟收治证明)",
+          "note": "Faxed or scanned copies are generally accepted, though the consular officer may ask for originals."
+        },
+        {
+          "id": "institution_licence",
+          "item": "Copy of the hospital's medical institution licence (医疗资质许可证)",
+          "note": "Some visa centres require it. Ask for it at the same time as the letter; the omission is the most common reason an S2 file is sent back."
+        }
+      ],
+      "from_applicant": [
+        {
+          "id": "diagnosis_certificate",
+          "item": "Diagnosis certificate from your treating physician at home, and where applicable transfer or referral documents from that institution",
+          "note": "Some centres require both."
+        },
+        {
+          "id": "bank_certificate",
+          "item": "Bank deposit certificate of not less than USD 10,000, in original",
+          "note": "The figure appears consistently across Chinese visa centres and embassies and is a hard threshold in practice, not a guideline. It is proof of funds, not a payment to anyone."
+        },
+        {
+          "id": "passport",
+          "item": "Passport with at least six months' validity and blank pages; application form; specification photograph; proof of legal stay if applying outside your country of nationality"
+        }
+      ],
+      "source_sections": [
+        "c8.2"
+      ]
+    },
+    "companion_rule": {
+      "summary": "Accompanying persons on an S2 medical application are restricted in a way that surprises almost everyone.",
+      "rules": [
+        "They must be family members: spouse, parents, parents-in-law, children, children's spouses, siblings, grandparents, grandchildren",
+        "Friends are excluded. No hired caregivers. An interpreter, assistant or business partner does not qualify",
+        "Normally no more than two",
+        "Each companion needs proof of the family relationship plus a hospital-issued certificate of accompaniment (陪护证明) from the same institution that issued the invitation"
+      ],
+      "consequences": [
+        "A paid interpreter or carer cannot travel on your S2 as your companion; if they need to be with you for the whole stay, they need their own visa on their own basis",
+        "An adult travelling with you who is not a relative must plan to enter separately, which may mean a different permitted stay and extension position"
+      ],
+      "source_sections": [
+        "c8.3"
+      ]
+    },
+    "process": {
+      "circularity_problem": "The hospital will only issue an invitation letter once it has accepted your case; acceptance requires full medical records, usually translated, plus digital imaging; the visa requires the invitation letter. You cannot get the visa until a hospital has reviewed your file, and you cannot be examined in China until you have the visa.",
+      "how_to_break_it": [
+        "Start at the hospital's international department, not the visa centre",
+        "Send the records package to the international departments of two or three candidate hospitals",
+        "Ask each, in writing, whether they will accept the case and whether they will issue an S2 invitation letter, an intended-admission certificate, a copy of the institution licence, and a certificate of accompaniment for each family member",
+        "Ask for the letter to state the full expected treatment period plus a margin, not just the first appointment",
+        "Allow four to eight weeks from first contact to visa in hand"
+      ],
+      "source_sections": [
+        "c8.5",
+        "c8.6"
+      ]
+    },
+    "extension": {
+      "where": "The exit-entry administration (出入境管理局) in your city, not the visa centre abroad",
+      "what_to_bring": [
+        "The hospital's documents",
+        "Your passport",
+        "Evidence of the original purpose"
+      ],
+      "processing": "Days to a couple of weeks depending on the city",
+      "warning": "Apply before your permitted stay expires. Overstaying carries fines and can affect future applications, and hospitals cannot fix it after the fact.",
+      "source_sections": [
+        "c8.8"
+      ]
+    },
+    "common_refusal_reasons": [
+      "The invitation letter is missing a required element (most often the signature, the passport number, or the source of funds)",
+      "The bank certificate is below the threshold or not in original",
+      "The accompanying person's family relationship cannot be proved",
+      "The stated dates are inconsistent between the hospital letter and the application form"
+    ],
+    "refusal_fix": "Fix the specific defect and reapply with a fresh letter whose dates match. Re-submitting the same file produces the same result.",
+    "source_sections": [
+      "c8.1",
+      "c8.2",
+      "c8.3",
+      "c8.4",
+      "c8.5",
+      "c8.6",
+      "c8.7",
+      "c8.8",
+      "c8.10"
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "dataset": "china-medical-support-services",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/treating-in-china-book",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "currency": "CNY",
+    "note": "The book describes service categories, how to arrange them and what they cost. It names no interpreter agency, translation company, carer agency, hotel or transport provider; any recommendation must come from the hospital's international department or from a source you verify yourself.",
+    "services": [
+      {
+        "id": "medical_interpreter_in_person",
+        "name_en": "In-person medical interpreter",
+        "name_cn": "医疗口译（陪同）",
+        "when_needed": "Every consent conversation involving anaesthesia, an implant or a risk of permanent harm; the discharge conversation; admission; daily ward rounds where decisions are made.",
+        "price": {
+          "unit": "per day",
+          "min_cny": 600,
+          "max_cny": 2000,
+          "note": "City-dependent"
+        },
+        "how_to_arrange": [
+          "Hire an independent interpreter who works for you, not for the hospital",
+          "Hospital international department staff may be included in the premium, but their employer is the hospital and their medical vocabulary varies",
+          "A family member is free and constant but is not a trained interpreter and cannot be both interpreter and emotional support"
+        ],
+        "quality_check": [
+          "Have you interpreted for a surgical consent conversation before?",
+          "What is the Chinese for a specific term from my case (anastomosis, stent, metastasis, spinal fusion)?",
+          "If I do not understand something, will you stop the doctor and make them explain again?",
+          "Will you write down the key terms, numbers, drug names and follow-up dates afterwards?"
+        ],
+        "rules": [
+          "The interpreter should interpret, not advise; if they start advising, say so",
+          "Never consent to anaesthesia through a machine translation app",
+          "Ward rounds happen without warning; ask the ward nurse the previous evening roughly when the round occurs"
+        ],
+        "source_sections": [
+          "c15.1",
+          "c15.2",
+          "c15.3",
+          "c15.4",
+          "c55.1"
+        ]
+      },
+      {
+        "id": "remote_interpretation",
+        "name_en": "Remote (phone or video) interpretation",
+        "name_cn": "远程口译",
+        "when_needed": "Outpatient consultations, short conversations on the ward, and when an in-person interpreter cannot be present.",
+        "price": {
+          "unit": "per hour",
+          "min_cny": null,
+          "max_cny": null,
+          "note": "Booked by the hour; the book gives no hourly range. See the in-person daily rate as an anchor."
+        },
+        "how_to_arrange": [
+          "Book by the hour",
+          "Confirm in advance whether the doctor will accept a phone call during a consultation; some find it disruptive, and the international department can tell you which"
+        ],
+        "quality_check": [
+          "Works well for short, factual conversations; not a substitute for an in-person interpreter at consent"
+        ],
+        "source_sections": [
+          "c15.4"
+        ]
+      },
+      {
+        "id": "certified_translation",
+        "name_en": "Certified written translation",
+        "name_cn": "认证笔译",
+        "when_needed": "Medical records, discharge summary, operative record, pathology report and insurance claims. Translation is a different skill from interpretation.",
+        "price": {
+          "unit": "per page",
+          "min_cny": 100,
+          "max_cny": 300
+        },
+        "how_to_arrange": [
+          "Use a recognised translation agency that can apply a seal",
+          "A bilingual friend's translation will be rejected by your insurer"
+        ],
+        "source_sections": [
+          "c15.5",
+          "c24.5",
+          "c55.1"
+        ]
+      },
+      {
+        "id": "professional_carer",
+        "name_en": "Professional carer (护工, hùgōng)",
+        "name_cn": "护工",
+        "when_needed": "When no family member can stay. Chinese hospitals assume a family member will be present and often provide a folding bed or chair.",
+        "price": {
+          "unit": "per day",
+          "min_cny": 200,
+          "max_cny": 500,
+          "note": "Around-the-clock costs more; a one-to-one overnight carer is a significant daily cost"
+        },
+        "what_they_do": [
+          "Washing",
+          "Toileting assistance",
+          "Repositioning",
+          "Feeding",
+          "Walking you to the bathroom",
+          "Fetching things",
+          "Staying awake when you cannot"
+        ],
+        "what_they_do_not_do": [
+          "Clinical tasks; nurses do dressings, medication and observations"
+        ],
+        "how_to_arrange": [
+          "Ask the ward nurse for a recommendation rather than accepting whoever approaches you",
+          "Ask whether they have looked after a patient with your kind of surgery",
+          "Ask whether they can communicate with you at all",
+          "If modesty matters, request a carer of the same sex at the point of hiring"
+        ],
+        "source_sections": [
+          "c28.1",
+          "c55.1"
+        ]
+      },
+      {
+        "id": "accommodation",
+        "name_en": "Accommodation near the hospital",
+        "name_cn": "医院附近住宿",
+        "when_needed": "Every trip; for inpatient stays the companion needs to be nearby, not the patient.",
+        "price": [
+          {
+            "type": "Hotel near hospital",
+            "unit": "per night",
+            "min_cny": 300,
+            "max_cny": 1200
+          },
+          {
+            "type": "Serviced apartment",
+            "unit": "per month",
+            "min_cny": 6000,
+            "max_cny": 20000
+          }
+        ],
+        "proximity_thresholds": [
+          "Under 500 metres from the hospital gate: can walk to a 7 a.m. ward round and return; the most valuable property in the trip and the most expensive per square metre",
+          "One to two kilometres: a ten-minute taxi or twenty-minute walk; morning taxis near large hospitals are hard to get",
+          "Beyond three kilometres: commuting to your own medical care; acceptable for a diagnostic trip, bad for inpatient care"
+        ],
+        "building_types": [
+          {
+            "type": "International-brand hotel",
+            "good_for": "Short diagnostic trips, companions who need to work",
+            "trap": "Expensive near hospitals; rooms smaller than photos"
+          },
+          {
+            "type": "Serviced apartment",
+            "good_for": "Stays over three weeks, families",
+            "trap": "Short-term rental of residential property is in an ambiguous regulatory position in some cities; book through an operator with a physical address and front desk"
+          },
+          {
+            "type": "Hospital-adjacent guesthouse / family hotel",
+            "good_for": "Cheap and close",
+            "trap": "Hard beds, shared facilities, no English, and the landlord may not be able to issue the registration document needed for a visa extension"
+          }
+        ],
+        "must_verify": [
+          "Can you register foreign guests? Hotels and guesthouses must register foreign guests with the local police, and not all are licensed to do so",
+          "Door width at the room and bathroom entrance; many are 70 cm or less",
+          "A step-free route from the street to the room, including the lift",
+          "Shower type: a walk-in shower with a seat is usable; a bathtub with a 50 cm rim is not after abdominal or orthopaedic surgery",
+          "Toilet height and grab bars actually installed, not promised",
+          "Bed height; Chinese hotel beds are frequently lower than Western ones",
+          "Ask for photographs of the bathroom door and shower"
+        ],
+        "booking_pattern": [
+          "Book the first week firmly at a place you can extend",
+          "Ask in writing what extension costs and whether the weekly rate is cheaper",
+          "Do not prepay the whole stay; cancellation terms are where money is lost when a discharge date moves",
+          "Keep one night's flexibility at the end for discharge day"
+        ],
+        "source_sections": [
+          "c13.1",
+          "c13.2",
+          "c13.3",
+          "c13.4",
+          "c13.5",
+          "c13.6",
+          "c55.1"
+        ]
+      },
+      {
+        "id": "local_transport",
+        "name_en": "Local transport and airport transfer",
+        "name_cn": "市内交通与接送",
+        "when_needed": "Airport arrival, hospital visits, discharge and intercity travel after treatment.",
+        "price": [
+          {
+            "type": "Airport taxi rank",
+            "unit": "per trip",
+            "note": "Metered and legitimate; unofficial drivers inside the terminal are not"
+          },
+          {
+            "type": "Ride-hailing",
+            "unit": "per trip",
+            "note": "Cheaper, but pickup points at hospitals and stations are often a designated gate, not the main entrance"
+          },
+          {
+            "type": "Street taxi",
+            "unit": "per trip",
+            "note": "Often more reliable for hospital trips because the rank is where the cars actually are"
+          }
+        ],
+        "practical_notes": [
+          "Have your destination written in Chinese characters",
+          "Ask hospital staff where the ride-hailing pickup is",
+          "Take taxis rather than the metro for the first two weeks after a procedure",
+          "Airport express trains are fast but difficult with luggage and a surgical wound"
+        ],
+        "source_sections": [
+          "c11.4",
+          "c14.1",
+          "c14.2"
+        ]
+      },
+      {
+        "id": "ambulance_and_medical_transfer",
+        "name_en": "Ambulance and private medical transfer",
+        "name_cn": "急救与医疗转运",
+        "when_needed": "Emergency, or moving between facilities when stable.",
+        "price": {
+          "unit": "per trip",
+          "min_cny": 200,
+          "max_cny": 800,
+          "note": "Plus treatment"
+        },
+        "practical_notes": [
+          "Emergency number is 120",
+          "Response times vary enormously by city and traffic; in dense urban areas a wait of fifteen to thirty minutes is realistic",
+          "You will probably be taken to the nearest hospital with capacity, not the one your surgeon works at; state a preference at the time of the call",
+          "The call taker will not speak English; have a Chinese speaker present or save the hospital international department number",
+          "For a stable patient moving between facilities, a private medical transfer arranged through the hospital is safer and more controllable than an ambulance"
+        ],
+        "source_sections": [
+          "c14.3",
+          "c55.1"
+        ]
+      }
+    ]
+  }
+}

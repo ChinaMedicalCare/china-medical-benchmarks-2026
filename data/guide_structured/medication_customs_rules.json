@@ -1,0 +1,147 @@
+{
+  "dataset": "china-medication-customs-rules",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/treating-in-china-book",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "collected": "2026",
+    "confidence": "medium",
+    "note": "This file covers customs and drug-regulation rules for carrying personal medication across borders. It does not answer questions about indication, dose, substitution or treatment. Those questions must go to a clinician.",
+    "general_rules": {
+      "entering_china": [
+        "Carry medication in the original box with the pharmacy label showing your name, the drug and the dose. Blister packs in a pill organiser prove nothing and invite questions",
+        "Carry a doctor's letter in English listing each drug, its dose and the condition being treated. One page, signed, on letterhead if possible",
+        "Carry a quantity consistent with personal use. For chronic medication, a few months is generally accepted; for controlled substances, assume considerably less",
+        "Make a customs declaration if the quantity is large or the drug is controlled. Declaring a permitted item takes two minutes; being found with an undeclared one takes considerably longer",
+        "Carry your own medication only; never a companion's or a relative's",
+        "Keep it in your hand luggage so a question is answered at the counter rather than after the bag has gone to a carousel"
+      ],
+      "leaving_china": [
+        "Personal-use quantities of prescribed medication are permitted",
+        "Carry original packaging with the pharmacy label",
+        "Carry the Chinese prescription plus a letter from the treating doctor in English naming each drug, dose and purpose",
+        "Carry a quantity consistent with the length of the trip home plus a reasonable margin, not a year's supply"
+      ],
+      "entering_home_country": [
+        "Controlled substances (opioids, sedatives, stimulants) require a permit or prior authorisation in most countries, sometimes obtained before travel",
+        "Traditional Chinese medicines containing animal or plant derivatives may be prohibited imports; Australia, the United States, the EU and the Gulf states all have lists, and they do not agree with each other",
+        "Injectable medicines need documentation for security screening; cold-chain items need to survive the flight"
+      ],
+      "practical_rule": "Declare, carry documentation, and carry only what you need.",
+      "source_sections": [
+        "c11.3",
+        "c23.7",
+        "c43.2",
+        "c8.9"
+      ]
+    },
+    "drug_classes": [
+      {
+        "id": "prescription",
+        "name_en": "Prescription medication for personal use",
+        "china_status": "Permitted in reasonable quantities with documentation.",
+        "requirements": [
+          "Original packaging with the pharmacy label showing your name, drug and dose",
+          "Doctor's letter in English listing each drug, dose and condition",
+          "Quantity consistent with personal use; a few months for chronic medication",
+          "Customs declaration if the quantity is significant"
+        ],
+        "confidence": "high",
+        "source_sections": [
+          "c11.3",
+          "c8.9"
+        ]
+      },
+      {
+        "id": "controlled",
+        "name_en": "Controlled substances: opioids, strong sedatives, stimulants",
+        "china_status": "Controlled or restricted in China in ways they may not be at home. Declare them and carry the letter.",
+        "requirements": [
+          "Original packaging and pharmacy label",
+          "Doctor's letter in English naming each drug, dose and purpose",
+          "Assume a considerably smaller permitted quantity than for ordinary chronic medication",
+          "Customs declaration",
+          "Check your home country's permit requirements before the return flight"
+        ],
+        "examples": [
+          "Anything containing codeine or other opioids",
+          "Stimulant medication for ADHD",
+          "Some sedatives and sleeping tablets",
+          "Cold and flu preparations containing pseudoephedrine"
+        ],
+        "confidence": "medium",
+        "source_sections": [
+          "c11.3",
+          "c43.2"
+        ]
+      },
+      {
+        "id": "biological",
+        "name_en": "Biological and injectable medicines",
+        "china_status": "Not prohibited as such, but documentation and cold chain matter.",
+        "requirements": [
+          "Doctor's letter and prescription",
+          "Syringes and needles for self-injection should travel with the medication and the letter",
+          "For a controlled drug delivered by pump or patch, carry the prescriber's letter and the device documentation together",
+          "For the return trip, injectables need documentation for security screening and cold-chain items need to survive the flight"
+        ],
+        "confidence": "medium",
+        "source_sections": [
+          "c11.3",
+          "c43.2"
+        ]
+      },
+      {
+        "id": "tcm_herbal",
+        "name_en": "Traditional Chinese medicine and herbal products",
+        "china_status": "Legal and regulated at the top, but animal derivatives are the most common seizure at Chinese customs. If it contains an endangered species derivative, leave it at home.",
+        "requirements": [
+          "Buy from a hospital pharmacy, not a market",
+          "Disclose every herb to your other doctors because interactions with anticoagulants, immunosuppressants and hepatically metabolised drugs are real",
+          "Check your destination country's import rules; several countries prohibit TCM containing animal or plant derivatives"
+        ],
+        "confidence": "medium",
+        "source_sections": [
+          "c23.5",
+          "c11.3",
+          "c43.2"
+        ]
+      },
+      {
+        "id": "medical_devices",
+        "name_en": "Medical devices: CPAP, insulin pens, cooling pouches",
+        "china_status": "Fine; none require special permission.",
+        "requirements": [
+          "Carry the prescriber's letter and device documentation for pumps or patches"
+        ],
+        "confidence": "medium",
+        "source_sections": [
+          "c11.3"
+        ]
+      }
+    ],
+    "quantity_guidance": {
+      "chronic_medication": "A few months is generally accepted.",
+      "controlled_substances": "Assume considerably less than a few months.",
+      "return_trip": "Enough for the trip home plus a reasonable margin, not a year's supply.",
+      "source_sections": [
+        "c11.3",
+        "c43.2"
+      ]
+    },
+    "declaration": {
+      "when": "If the quantity is large or the drug is controlled.",
+      "why": "Declaring a permitted item takes two minutes; being found with an undeclared one takes considerably longer.",
+      "source_sections": [
+        "c11.3"
+      ]
+    },
+    "refusal_boundary": "This tool answers customs and drug-regulation questions only. It does not answer questions about what drug to take, dose, substitution, interactions or treatment alternatives; those require a clinician who has examined the patient."
+  }
+}

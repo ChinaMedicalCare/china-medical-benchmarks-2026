@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "China Medical Care — Oncology & Travel Medical Dossier Checklists",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "license",
+    "verified_at",
+    "total_scenarios",
+    "scenarios"
+  ],
+  "properties": {
+    "dataset": {
+      "const": "china-oncology-dossier-checklists"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "medical_disclaimer": {
+      "type": "string"
+    },
+    "total_scenarios": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "summary",
+          "items"
+        ]
+      }
+    }
+  }
+}

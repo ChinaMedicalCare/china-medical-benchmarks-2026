@@ -1,0 +1,530 @@
+{
+  "dataset": "china-oncology-dossier-checklists",
+  "version": "2026-12",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/tools/dossier-checklist",
+  "guide_url": "https://www.chinamedical.care/guide/medical-records-preparation",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "total_scenarios": 4,
+  "scenarios": [
+    {
+      "id": "precision_oncology",
+      "title": {
+        "en": "Precision Oncology & Drug Sensitivity Testing",
+        "zh": "精准肿瘤与功能学药敏检测",
+        "ar": "علاج الأورام الدقيق واختبارات حساسية الأدوية",
+        "ru": "Прецизионная онкология и функциональное тестирование"
+      },
+      "summary": {
+        "en": "For patients considering PDC, PDO, PDX, or humanised immune tumour model screening alongside clinical coordination.",
+        "zh": "适用于拟评估人源肿瘤模型药敏筛选（PDC / PDO / PDX / 免疫人源化）及联合临床治疗的患者。",
+        "ar": "للمرضى الذين يدرسون فحص نماذج الأورام (PDC / PDO / PDX) أو التقييم المناعي مع التنسيق الطبي.",
+        "ru": "Для пациентов, рассматривающих скрининг на моделях опухоли (PDC / PDO / PDX) и клиническую координацию."
+      },
+      "items": [
+        {
+          "key": "pathology_report",
+          "required": true,
+          "label": {
+            "en": "Confirmed pathology & immunohistochemistry (IHC) report",
+            "zh": "确诊病理报告及免疫组化（IHC）报告",
+            "ar": "تقرير الباثولوجيا المؤكّد وتقرير الكيمياء المناعية (IHC)",
+            "ru": "Подтверждённый гистологический отчёт и данные ИГХ (IHC)"
+          },
+          "tip": {
+            "en": "Original language is completely fine — no self-translation needed. An initial records review is free.",
+            "zh": "发送原语言即可，无需提前自行翻译；初次病历评估免费。",
+            "ar": "إرسال التقرير بلغته الأصلية كافٍ تماماً ولا حاجة للترجمة المسبقة. المراجعة الأولية مجانية.",
+            "ru": "Подходит отчёт на языке оригинала — переводить самостоятельно не нужно. Первичная оценка бесплатна."
+          }
+        },
+        {
+          "key": "dicom_imaging",
+          "required": true,
+          "label": {
+            "en": "Recent CT / MRI / PET-CT in raw DICOM format",
+            "zh": "近期 CT / MRI / PET-CT 原始 DICOM 影像文件",
+            "ar": "صور CT / MRI / PET-CT حديثة بصيغة DICOM الأصلية",
+            "ru": "Недавние КТ / МРТ / ПЭТ-КТ в исходном формате DICOM"
+          },
+          "tip": {
+            "en": "Phone photos of film sheets cannot be used for MDT or surgical planning. Request raw DICOM files on CD/USB or via your hospital's cloud download link.",
+            "zh": "手机翻拍胶片无法用于 MDT 或手术评估。请向原医院影像科索要原始 DICOM 光盘、U盘或云端原始下载包。",
+            "ar": "صور الهاتف للأفلام غير صالحة لتقييم الفريق متعدد التخصصات أو الجراحة. اطلب ملفات DICOM الأصلية من قسم الأشعة.",
+            "ru": "Фотографии плёнки с телефона не подходят для консилиума или хирургического планирования. Запросите исходные файлы DICOM на диске или облачной ссылке."
+          }
+        },
+        {
+          "key": "ffpe_tissue_or_slides",
+          "required": true,
+          "label": {
+            "en": "FFPE tissue block or unstained slides (or fresh biopsy plan)",
+            "zh": "石蜡包埋组织块（FFPE）或未染色白片（或新取样可行性说明）",
+            "ar": "كتلة نسيجية شمعية (FFPE) أو شرائح غير مصبوغة (أو خطة خزعة)",
+            "ru": "Парафиновый блок (FFPE) или неокрашенные стёкла (либо план свежей биопсии)"
+          },
+          "tip": {
+            "en": "Live functional drug-sensitivity models (PDC/PDO/PDX) typically require viable fresh tissue, while pathology re-review uses FFPE blocks or 10–15 unstained slides. Confirm what is archived before travel.",
+            "zh": "活体药敏检测（PDC/PDO/PDX）通常需新鲜肿瘤组织；病理复核需石蜡块或 10–15 张未染色白片。出行前请确认医院病理科留存情况。",
+            "ar": "تتطلب النماذج الحية (PDC/PDO/PDX) نسيجاً طازجاً، بينما يحتاج إعادة فحص الباثولوجيا إلى كتل FFPE أو 10–15 شريحة غير مصبوغة.",
+            "ru": "Для живых моделей (PDC/PDO/PDX) обычно нужна свежая ткань, а для пересмотра гистологии — блоки FFPE или 10–15 неокрашенных стёкол."
+          }
+        },
+        {
+          "key": "treatment_timeline",
+          "required": true,
+          "label": {
+            "en": "Complete prior treatment & medication timeline",
+            "zh": "既往完整治疗与用药时间线（方案、起止时间与疗效变化）",
+            "ar": "سجل زمني كامل للعلاجات والأدوية السابقة والاستجابة لها",
+            "ru": "Полная хронология предшествующего лечения, схем и динамики ответа"
+          },
+          "tip": {
+            "en": "Include surgery dates, chemotherapy/targeted/immunotherapy drug names, start and stop dates, and whether scans showed response or progression.",
+            "zh": "请包含手术时间、化疗/靶向/免疫药物名称、起止日期及历次复查评估（缓解、稳定或进展）情况。",
+            "ar": "اذكر تواريخ الجراحة وأسماء أدوية العلاج الكيماوي والموجه والمناعي وتواريخ البدء والانتهاء ونتائج التقييم.",
+            "ru": "Укажите даты операций, названия препаратов, сроки курсов и результаты контрольных обследований."
+          }
+        },
+        {
+          "key": "current_lab_panel",
+          "required": true,
+          "label": {
+            "en": "Recent blood work (CBC, liver/kidney, coagulation & tumour markers)",
+            "zh": "近 2–4 周血液检查（血常规、肝肾功能、凝血及肿瘤标志物）",
+            "ar": "تحاليل دم حديثة خلال 2–4 أسابيع (صورة الدم، وظائف الكبد والكلى، التجلط، دلالات الأورام)",
+            "ru": "Недавние анализы крови за 2–4 недели (ОАК, биохимия, коагулограмма, онкомаркеры)"
+          },
+          "tip": {
+            "en": "Helps physicians judge organ reserve and immediate eligibility for biopsy, systemic therapy, or admission.",
+            "zh": "帮助临床团队评估肝肾功能储备及是否具备穿刺取样、全身治疗或住院条件。",
+            "ar": "تساعد الأطباء في تقييم كفاءة الأعضاء وأهلية المريض للخزعة أو العلاج.",
+            "ru": "Позволяет врачам оценить функциональный резерв органов и готовность к биопсии или терапии."
+          }
+        },
+        {
+          "key": "passport_id",
+          "required": true,
+          "label": {
+            "en": "Patient passport bio page (for hospital registration & visa invitation)",
+            "zh": "患者护照首页信息（用于医院建档及医疗签证邀请函）",
+            "ar": "صفحة البيانات في جواز سفر المريض (للتسجيل في المستشفى ودعوة التأشيرة)",
+            "ru": "Главная страница загранпаспорта пациента (для регистрации и приглашения на визу)"
+          },
+          "tip": {
+            "en": "Only required once you proceed to hospital scheduling; keep personal IDs local until you submit an enquiry.",
+            "zh": "仅在正式安排医院评估或签证邀请函时提供；提交咨询前无需上传任何证件文件。",
+            "ar": "يُطلب فقط عند جدولة المستشفى أو إصدار دعوة التأشيرة؛ لا ترفع وثائق قبل إرسال الطلب.",
+            "ru": "Понадобится на этапе записи в клинику и оформления приглашения; не загружайте документы до отправки запроса."
+          }
+        },
+        {
+          "key": "ngs_genomic",
+          "required": false,
+          "label": {
+            "en": "NGS / comprehensive genomic profiling report (if done)",
+            "zh": "基因检测（NGS）完整报告（如有）",
+            "ar": "تقرير التسلسل الجيني الشامل (NGS) إن وُجد",
+            "ru": "Отчёт о секвенировании нового поколения (NGS), если выполнялось"
+          },
+          "tip": {
+            "en": "Full variant list and PDF report help avoid duplicate testing and guide targeted/combination panels.",
+            "zh": "完整的基因突变位点 PDF 报告有助于避免重复检测，并辅助确定靶向/联合候选方案。",
+            "ar": "تقرير الطفرات الكامل يساعد على تجنب تكرار الفحوصات ويوجه اختيار العلاجات الموجهة.",
+            "ru": "Полный отчёт с перечнем мутаций помогает избежать повторных тестов и подобрать таргетные комбинации."
+          }
+        },
+        {
+          "key": "discharge_summary",
+          "required": false,
+          "label": {
+            "en": "Surgical operation notes & latest hospital discharge summary",
+            "zh": "手术记录及最近一次出院小结（如有）",
+            "ar": "تقرير العملية الجراحية وآخر ملخص خروج من المستشفى",
+            "ru": "Протокол операции и последняя выписка из стационара"
+          },
+          "tip": {
+            "en": "Original language documents are accepted directly; our team organises a bilingual clinical summary.",
+            "zh": "支持原语言直接提交，由协调团队整理为双语病历摘要。",
+            "ar": "تُقبل الوثائق بلغتها الأصلية، ويتولى فريقنا إعداد ملخص طبي ثنائي اللغة.",
+            "ru": "Принимаются документы на языке оригинала — команда сама подготовит клиническое резюме."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mdt_second_opinion",
+      "title": {
+        "en": "Oncology MDT & Second Opinion",
+        "zh": "肿瘤多学科会诊（MDT）与治疗方案复核",
+        "ar": "مراجعة الفريق الطبي متعدد التخصصات (MDT) والرأي الثاني",
+        "ru": "Мультидисциплинарный консилиум (MDT) и второе мнение"
+      },
+      "summary": {
+        "en": "For patients seeking a joint written review across medical oncology, surgery, radiation and pathology.",
+        "zh": "适用于希望由内科、外科、放疗与病理专家联合出具书面评估意见的患者。",
+        "ar": "للمرضى الباحثين عن رأي طبي مكتوب مشترك من أطباء الأورام والجراحة والأشعة والباثولوجيا.",
+        "ru": "Для пациентов, которым нужно письменное заключение консилиума онкологов, хирургов и радиологов."
+      },
+      "items": [
+        {
+          "key": "pathology_report",
+          "required": true,
+          "label": {
+            "en": "Confirmed pathology & IHC report",
+            "zh": "确诊病理报告及免疫组化（IHC）报告",
+            "ar": "تقرير الباثولوجيا المؤكّد وتقرير IHC",
+            "ru": "Подтверждённый гистологический отчёт и ИГХ"
+          },
+          "tip": {
+            "en": "Send in the original language — no need to translate in advance. Initial case review is free.",
+            "zh": "无需提前自行翻译，发原始语言即可，初次病历评估免费。",
+            "ar": "أرسل التقرير بلغته الأصلية دون حاجة للترجمة المسبقة. المراجعة الأولية مجانية.",
+            "ru": "Отправляйте на языке оригинала, предварительный перевод не нужен. Первичная оценка бесплатна."
+          }
+        },
+        {
+          "key": "dicom_imaging",
+          "required": true,
+          "label": {
+            "en": "Serial CT / MRI / PET-CT in raw DICOM format (current & prior)",
+            "zh": "前后对比 CT / MRI / PET-CT 原始 DICOM 影像（含近期与既往）",
+            "ar": "صور CT / MRI / PET-CT متتابعة (الحالية والسابقة) بصيغة DICOM الأصلية",
+            "ru": "Серия КТ / МРТ / ПЭТ-КТ (актуальные и предыдущие) в формате DICOM"
+          },
+          "tip": {
+            "en": "Phone photos of films cannot be reviewed by an MDT panel. Request raw DICOM files from your radiology department so surgeons and radiologists can scroll slice by slice.",
+            "zh": "手机拍片无法用于 MDT 会诊。请索要原始 DICOM 文件，供影像科与外科专家逐层读片对比病灶变化。",
+            "ar": "صور الهاتف لا تصلح لمراجعة MDT. اطلب ملفات DICOM الأصلية ليتمكن الجراحون وأطباء الأشعة من فحص كل شريحة.",
+            "ru": "Снимки с телефона не подходят для MDT. Нужны исходные файлы DICOM для послойного сравнения очагов."
+          }
+        },
+        {
+          "key": "treatment_timeline",
+          "required": true,
+          "label": {
+            "en": "Chronological summary of prior therapies & drug responses",
+            "zh": "既往完整治疗与用药时间线（手术、放化疗、靶向及免疫）",
+            "ar": "ملخص زمني للعلاجات السابقة والاستجابة للأدوية",
+            "ru": "Хронология всех этапов лечения и переносимости препаратов"
+          },
+          "tip": {
+            "en": "Include exact regimens, cycles completed, dose reductions, and reasons for switching therapy.",
+            "zh": "请注明具体方案、周期数、是否减量以及更换方案的原因（耐药、不耐受或复发）。",
+            "ar": "وضّح البروتوكولات والدورات المكتملة وتعديل الجرعات وأسباب تغيير العلاج.",
+            "ru": "Укажите схемы, количество циклов, коррекции доз и причины смены терапии."
+          }
+        },
+        {
+          "key": "current_lab_panel",
+          "required": true,
+          "label": {
+            "en": "Latest blood tests & tumour markers (within 2–4 weeks)",
+            "zh": "近期血常规、生化全套及肿瘤标志物报告（2–4 周内）",
+            "ar": "أحدث تحاليل الدم ودلالات الأورام (خلال 2–4 أسابيع)",
+            "ru": "Свежие анализы крови и онкомаркеры (за последние 2–4 недели)"
+          },
+          "tip": {
+            "en": "Recent laboratory values allow the MDT panel to evaluate current safety margins.",
+            "zh": "用于评估患者当前的肝肾骨髓耐受度与最新病情基线。",
+            "ar": "تتيح للفريق تقييم الحالة الحالية والحدود الآمنة للعلاج.",
+            "ru": "Позволяют консилиуму оценить текущие показатели безопасности."
+          }
+        },
+        {
+          "key": "clinical_questions",
+          "required": true,
+          "label": {
+            "en": "Key questions & current clinical status (ECOG / symptoms)",
+            "zh": "核心咨询问题及患者当前体能状况（能否正常饮食/活动）",
+            "ar": "الأسئلة الرئيسية والحالة البدنية الحالية للمريض",
+            "ru": "Ключевые вопросы к консилиуму и текущее общее состояние (ECOG)"
+          },
+          "tip": {
+            "en": "Clearly listing 2–4 decision questions (e.g., resectability, radiotherapy vs. systemic options) makes the MDT report concrete.",
+            "zh": "列明 2–4 个最关心的问题（如能否手术切除、局部放疗或全身方案调整），能让会诊意见更聚焦。",
+            "ar": "تحديد 2–4 أسئلة واضحة (مثل إمكانية الجراحة أو العلاج الإشعاعي) يجعل تقرير MDT أكثر دقة.",
+            "ru": "2–4 конкретных вопроса (например, о резектабельности или смене линии терапии) делают заключение предметным."
+          }
+        },
+        {
+          "key": "ngs_genomic",
+          "required": false,
+          "label": {
+            "en": "Molecular / genetic testing reports (EGFR, RAS, MSI, PD-L1, etc.)",
+            "zh": "分子病理 / 基因检测与 PD-L1 等生物标志物报告（如有）",
+            "ar": "تقارير الفحوصات الجينية والمؤشرات الحيوية (مثل PD-L1 وEGFR)",
+            "ru": "Результаты молекулярного тестирования (EGFR, RAS, MSI, PD-L1 и др.)"
+          },
+          "tip": {
+            "en": "Helps MDT oncologists evaluate targeted and immunotherapy eligibility.",
+            "zh": "有助于肿瘤内科判断靶向药与免疫检查点抑制剂的适用性。",
+            "ar": "تساعد أطباء الأورام على تقييم ملاءمة العلاجات الموجهة والمناعية.",
+            "ru": "Помогают оценить показания к таргетной и иммунотерапии."
+          }
+        },
+        {
+          "key": "ffpe_tissue_or_slides",
+          "required": false,
+          "label": {
+            "en": "FFPE tissue block or unstained slides (if pathology re-review is needed)",
+            "zh": "石蜡包埋组织块（FFPE）或未染色白片（如需病理会诊复核）",
+            "ar": "كتلة FFPE أو شرائح غير مصبوغة (عند الحاجة لإعادة فحص الباثولوجيا)",
+            "ru": "Блок FFPE или неокрашенные стёкла (если нужен пересмотр гистологии)"
+          },
+          "tip": {
+            "en": "Not always required for a preliminary remote review, but helpful if diagnosis or subtype is uncertain.",
+            "zh": "远程初步会诊通常可先看病理报告，若分型存疑则需携带切片复核。",
+            "ar": "ليست مطلوبة دائماً للمراجعة المبدئية عن بُعد، لكنها مهمة إذا كان التشخيص غير محسوم.",
+            "ru": "Для первичного заочного разбора не всегда обязательны, но важны при спорном диагнозе."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cart_therapy",
+      "title": {
+        "en": "CAR-T Cell Therapy Evaluation",
+        "zh": "CAR-T 细胞治疗评估",
+        "ar": "تقييم العلاج بخلايا CAR-T",
+        "ru": "Оценка для CAR-T-клеточной терапии"
+      },
+      "summary": {
+        "en": "For patients with haematological malignancies or approved indications seeking eligibility review at Grade 3A centres.",
+        "zh": "适用于血液肿瘤等符合适应症方向的患者，在三甲医院细胞治疗中心发起可行性评估。",
+        "ar": "للمرضى المصابين بأورام الدم أو الحالات المشمولة بالمؤشرات المعتمدة لتقييم الأهلية في مراكز 3A.",
+        "ru": "Для пациентов с гематологическими злокачественными заболеваниями, запрашивающих оценку в центрах категории 3A."
+      },
+      "items": [
+        {
+          "key": "pathology_flow",
+          "required": true,
+          "label": {
+            "en": "Pathology, bone marrow & flow cytometry immunophenotyping reports",
+            "zh": "确诊病理、骨髓穿刺/活检及流式细胞术免疫分型报告",
+            "ar": "تقارير الباثولوجيا ونخاع العظم والتنميط المناعي بالتدفق الخلوي",
+            "ru": "Гистология, трепанобиопсия/миелограмма и иммунофенотипирование (проточная цитометрия)"
+          },
+          "tip": {
+            "en": "Target antigen expression (e.g., CD19, BCMA) is essential for matching an approved CAR-T product. Original language is accepted.",
+            "zh": "需能体现靶点抗原表达（如 CD19、BCMA 等）以评估对应产品适配性。支持原语言直接发送。",
+            "ar": "يُعد بيان المستضد المستهدف (مثل CD19 أو BCMA) أساسياً لتقييم المنتج المناسب. اللغة الأصلية مقبولة.",
+            "ru": "Критически важно подтверждение экспрессии целевого антигена (CD19, BCMA и др.). Принимается оригинал."
+          }
+        },
+        {
+          "key": "dicom_pet_imaging",
+          "required": true,
+          "label": {
+            "en": "Recent PET-CT / CT / MRI in raw DICOM format",
+            "zh": "近期 PET-CT / CT / MRI 原始 DICOM 影像文件",
+            "ar": "صور PET-CT / CT / MRI حديثة بصيغة DICOM الأصلية",
+            "ru": "Недавние ПЭТ-КТ / КТ / МРТ в исходном формате DICOM"
+          },
+          "tip": {
+            "en": "Baseline tumour burden and extramedullary involvement require raw DICOM files rather than smartphone photos.",
+            "zh": "评估基线肿瘤负荷及髓外侵犯需原始 DICOM 文件，手机拍片无法代替。",
+            "ar": "يتطلب تقييم حجم الورم الأساسي ملفات DICOM الأصلية وليس صور الهاتف.",
+            "ru": "Оценка исходной опухолевой нагрузки требует исходных файлов DICOM, а не фото с телефона."
+          }
+        },
+        {
+          "key": "treatment_timeline",
+          "required": true,
+          "label": {
+            "en": "Complete history of prior lines, transplants & current disease status",
+            "zh": "既往所有化疗线数、移植史及当前复发/难治情况时间线",
+            "ar": "السجل الكامل لخطوط العلاج السابقة وزراعة الخلايا والحالة الحالية للمرض",
+            "ru": "Полная история всех линий терапии, трансплантаций и текущий статус заболевания"
+          },
+          "tip": {
+            "en": "Note previous CAR-T or targeted antibody exposure if any, as washout periods and antigen status matter.",
+            "zh": "请标注是否曾接受过其他细胞免疫或靶向抗体治疗及洗脱期。",
+            "ar": "اذكر أي علاج سابق بـ CAR-T أو الأجسام المضادة الموجهة.",
+            "ru": "Укажите, проводилась ли ранее CAR-T-терапия или терапия моноклональными антителами."
+          }
+        },
+        {
+          "key": "organ_function_labs",
+          "required": true,
+          "label": {
+            "en": "Organ function & infection panel (CBC, LFT/RFT, Echo/ECG, viral serology)",
+            "zh": "近期心肺肝肾功能、血常规、超声心动图及传染病筛查报告",
+            "ar": "فحوصات وظائف الأعضاء والعدوى (صورة الدم، الكبد والكلى، تخطيط صدى القلب، الفيروسات)",
+            "ru": "Анализы функции органов, ЭхоКГ/ЭКГ, ОАК и скрининг на вирусные инфекции"
+          },
+          "tip": {
+            "en": "Lymphocyte count and cardiac/hepatic/renal reserve determine whether apheresis and conditioning are safe.",
+            "zh": "淋巴细胞绝对值及心肝肾储备决定是否可安全进行单采及清淋预处理。",
+            "ar": "تحدد نسبة الخلايا اللمفاوية وكفاءة القلب والكبد والكلى إمكانية الفصادة والعلاج بأمان.",
+            "ru": "Показатели лимфоцитов и функция сердца/печени/почек определяют безопасность афереза и кондиционирования."
+          }
+        },
+        {
+          "key": "passport_id",
+          "required": true,
+          "label": {
+            "en": "Patient passport bio page (for hospital admission & S2/S1 visa letter)",
+            "zh": "患者护照首页（用于三甲医院建档及医疗签证邀请函）",
+            "ar": "صفحة جواز السفر (للتسجيل في المستشفى وخطاب دعوة التأشيرة)",
+            "ru": "Главная страница загранпаспорта (для оформления карты и приглашения на визу)"
+          },
+          "tip": {
+            "en": "CAR-T manufacturing and inpatient monitoring typically require several weeks in China, so early visa planning matters.",
+            "zh": "CAR-T 细胞制备与回输监测通常需在华停留数周，评估通过后需及时办理医院邀请函与签证。",
+            "ar": "يتطلب تصنيع خلايا CAR-T والمراقبة عادةً عدة أسابيع في الصين، لذا يُنصح بالتخطيط المبكر للتأشيرة.",
+            "ru": "Производство CAR-T и наблюдение занимают несколько недель в Китае, поэтому важно заранее планировать визу."
+          }
+        },
+        {
+          "key": "ngs_cytogenetics",
+          "required": false,
+          "label": {
+            "en": "Cytogenetics, FISH & molecular mutation reports (if done)",
+            "zh": "染色体核型、FISH 及分子基因突变报告（如有）",
+            "ar": "تقارير الوراثة الخلوية وFISH والطفرات الجزيئية (إن وُجدت)",
+            "ru": "Цитогенетика, FISH и молекулярные исследования (если проводились)"
+          },
+          "tip": {
+            "en": "Provides risk-stratification context for the haematology team.",
+            "zh": "帮助血液科团队判断高危分子遗传学分层与预后风险。",
+            "ar": "تمنح فريق أمراض الدم صورة أوضح لتصنيف الخطورة.",
+            "ru": "Помогает гематологам оценить молекулярные факторы риска."
+          }
+        },
+        {
+          "key": "discharge_summary",
+          "required": false,
+          "label": {
+            "en": "Latest inpatient discharge & bridging therapy notes",
+            "zh": "近期住院出院记录及桥接治疗说明（如有）",
+            "ar": "أحدث ملخص خروج وملاحظات العلاج الجسري",
+            "ru": "Последняя выписка и сведения о бридж-терапии"
+          },
+          "tip": {
+            "en": "Submit in original language; our coordinators summarise and translate everything.",
+            "zh": "提交原始文件即可，协调团队负责整理翻译。",
+            "ar": "قدّمها بلغتها الأصلية، وسيتولى المنسّقون التلخيص والترجمة.",
+            "ru": "Можно отправить в оригинале — координаторы подготовят перевод и резюме."
+          }
+        }
+      ]
+    },
+    {
+      "id": "medical_tourism",
+      "title": {
+        "en": "Medical Tourism, Screening & TCM Wellness",
+        "zh": "医疗旅游、高端体检与中医调养",
+        "ar": "السياحة العلاجية والفحص الشامل والاستشفاء بالطب الصيني",
+        "ru": "Медицинский туризм, чек-ап и оздоровление ТКМ"
+      },
+      "summary": {
+        "en": "For planned executive health checks, TCM conditioning, dental, orthopaedic or elective programmes in China.",
+        "zh": "适用于计划来华进行高端全身体检、中医体质调养、口腔、骨科或康复项目的访客。",
+        "ar": "للزوار المخططين لإجراء فحوصات طبية شاملة أو برامج الطب الصيني التقليدي أو الأسنان أو العظام أو التأهيل.",
+        "ru": "Для планирующих в Китае комплексный чек-ап, программы ТКМ, стоматологию, ортопедию или реабилитацию."
+      },
+      "items": [
+        {
+          "key": "passport_id",
+          "required": true,
+          "label": {
+            "en": "Passport bio page & visa / entry eligibility check",
+            "zh": "护照首页及入境签证安排确认",
+            "ar": "صفحة جواز السفر والتحقق من متطلبات التأشيرة",
+            "ru": "Главная страница загранпаспорта и проверка визовых требований"
+          },
+          "tip": {
+            "en": "Check whether your passport qualifies for short-stay travel or requires an S2 private-affairs medical visa supported by a hospital invitation letter.",
+            "zh": "请确认是否符合短期入境条件，或需由医院出具邀请函办理 S2 私人事务（就医）签证。",
+            "ar": "تحقق مما إذا كان جوازك مؤهلاً للإعفاء القصير أو يتطلب تأشيرة S2 بدعوة من المستشفى.",
+            "ru": "Уточните, подходит ли безвизовый въезд для вашей цели или требуется виза S2 по приглашению клиники."
+          }
+        },
+        {
+          "key": "health_summary",
+          "required": true,
+          "label": {
+            "en": "Goals, symptoms or desired screening / wellness focus",
+            "zh": "核心诉求、目前不适症状或期望检查/调理项目",
+            "ar": "الأهداف الصحية أو الأعراض الحالية أو برامج الفحص والاستشفاء المطلوبة",
+            "ru": "Цели поездки, текущие жалобы или интересующие программы обследования/ТКМ"
+          },
+          "tip": {
+            "en": "Original language notes are fine. Helps us match you with the right hospital department or TCM clinic before arrival.",
+            "zh": "用母语简述即可，便于我们在您出发前精准匹配对应医院科室或中医专家。",
+            "ar": "الملاحظات بلغتك الأم كافية لتحديد القسم الطبي أو عيادة الطب الصيني المناسبة قبل وصولك.",
+            "ru": "Достаточно описания на родном языке — это поможет заранее подобрать профильное отделение."
+          }
+        },
+        {
+          "key": "medications_allergies",
+          "required": true,
+          "label": {
+            "en": "Current daily medications, supplements & known allergies",
+            "zh": "目前规律服用的药物、保健品及已知药物/食物过敏史",
+            "ar": "الأدوية والمكملات اليومية الحالية وأي حساسية معروفة للأدوية أو الأطعمة",
+            "ru": "Список регулярно принимаемых лекарств, добавок и известных аллергий"
+          },
+          "tip": {
+            "en": "Critical before contrast imaging, sedated endoscopy, dental/orthopaedic procedures, or herbal TCM prescriptions.",
+            "zh": "做增强影像、无痛胃肠镜、口腔/骨科处置或开具中药调理方前必须核对，避免药物相互作用或过敏风险。",
+            "ar": "ضروري قبل التصوير بالصبغة أو التنظير تحت التخدير أو الإجراءات السنية أو وصفات الأعشاب الصينية.",
+            "ru": "Критически важно перед КТ с контрастом, седацией, процедурами и назначением фитопрепаратов ТКМ."
+          }
+        },
+        {
+          "key": "travel_window",
+          "required": true,
+          "label": {
+            "en": "Preferred Chinese cities, travel dates & companion needs",
+            "zh": "意向前往城市（如深圳/上海/北京/广州）、行程日期及陪同需求",
+            "ar": "المدن الصينية المفضلة وتواريخ السفر واحتياجات المرافق والترجمة",
+            "ru": "Предпочитаемые города (Шэньчжэнь/Шанхай/Пекин/Гуанчжоу), даты и потребность в сопровождении"
+          },
+          "tip": {
+            "en": "Knowing your travel window lets us sequence fasting blood draws, imaging and specialist follow-ups into minimal clinic days.",
+            "zh": "明确行程窗口后，可提前把空腹抽血、影像检查与专家复诊浓缩排期，减少候诊与往返天数。",
+            "ar": "معرفة فترة سفرك تساعدنا على تنسيق الفحوصات الصباحية والأشعة ومواعيد الأطباء في أقل عدد من الأيام.",
+            "ru": "Знание дат поездки позволяет скомпоновать анализы натощак, снимки и приёмы в минимальное число дней."
+          }
+        },
+        {
+          "key": "prior_checkup",
+          "required": false,
+          "label": {
+            "en": "Previous check-up, imaging or lab reports (past 12 months)",
+            "zh": "近 12 个月体检、影像或化验报告（如有）",
+            "ar": "تقارير الفحص الدوري أو الأشعة أو المختبر خلال آخر 12 شهراً",
+            "ru": "Результаты чек-апов, снимков и анализов за последние 12 месяцев"
+          },
+          "tip": {
+            "en": "Original language files are welcome; avoids repeating recent baseline tests unnecessarily.",
+            "zh": "发原语言即可，有助于避免重复不必要的常规项目。",
+            "ar": "نقبل الملفات بلغتها الأصلية لتفادي تكرار الفحوصات الأساسية دون داعٍ.",
+            "ru": "Принимаются в оригинале — позволяет избежать лишних повторных обследований."
+          }
+        },
+        {
+          "key": "chronic_records",
+          "required": false,
+          "label": {
+            "en": "Chronic condition notes (cardiac, diabetes, orthopaedic implants, etc.)",
+            "zh": "慢性病史或体内植入物说明（心脏病、糖尿病、支架/起搏器等，如有）",
+            "ar": "ملاحظات الأمراض المزمنة أو الدعامات والأجهزة المزروعة (إن وُجدت)",
+            "ru": "Сведения о хронических заболеваниях и имплантах (стенты, кардиостимулятор и т. д.)"
+          },
+          "tip": {
+            "en": "Important for MRI safety screening (pacemakers/implants) and sedation clearance.",
+            "zh": "进行高场强 MRI 检查或无痛麻醉前必须确认体内金属/电子植入物兼容性。",
+            "ar": "مهم للتحقق من أمان التصوير بالرنين المغناطيسي والتخدير.",
+            "ru": "Важно для проверки безопасности перед МРТ и анестезией."
+          }
+        }
+      ]
+    }
+  ]
+}

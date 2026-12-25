@@ -1,0 +1,387 @@
+{
+  "dataset": "china-medical-budget-templates",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/hospital-costs-china",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "currency": "CNY",
+    "collected": "2026",
+    "note": "All figures are indicative ranges collected in 2026, for budgeting only. They are not quotations. Chinese hospital pricing varies by city, hospital tier, ward type and material choice. Obtain a written, itemised estimate from the hospital for your specific case before committing to travel.",
+    "surgical_cost_policy": "Surgical costs are deliberately not listed. The range from a cataract operation to a spinal fusion spans two orders of magnitude, and a table cannot carry the difference between a domestic and an imported implant, or a standard and an international department stay. The hospital must give the number.",
+    "seven_cost_lines": [
+      {
+        "id": "consultation_diagnostics",
+        "name_en": "Consultation and diagnostics",
+        "detail": "Registration fees, specialist consultations, imaging, laboratory work, pathology. Small individually, and the line most likely to be underestimated because diagnosis is iterative and tests repeat.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "procedure",
+        "name_en": "The procedure itself",
+        "detail": "Surgeon's fee, anaesthesia, operating theatre, consumables. Materials are frequently the largest single component: an orthopaedic implant or cardiac stent can exceed the surgical fee several times over. Ask for the price of both the imported and domestic option before consenting.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "ward",
+        "name_en": "The ward",
+        "detail": "Charged per day and varies by an order of magnitude between a multi-bed room, a single room in a standard ward, and an international department suite. Post-operative stay length is the variable you control least.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "medication",
+        "name_en": "Medication",
+        "detail": "Inpatient drugs are billed during the stay; discharge medication is billed separately at the hospital pharmacy. Oncology drugs and biologics are the outliers: a single cycle can exceed everything else combined.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "interpretation",
+        "name_en": "Interpretation",
+        "detail": "Either a daily rate for an in-person interpreter or an hourly rate for remote interpretation. Needed at admission, consent, daily ward rounds, discharge and the pharmacy. Budget for the whole inpatient period, not just the consultation.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "non_medical",
+        "name_en": "The non-medical layer",
+        "detail": "Accommodation for you and a companion, food, local transport, airport transfers, phone data. For a three-week stay with one companion this is not trivial, and in coastal cities near the hospital it can approach the cost of the medical care itself.",
+        "source_section": "c4.1"
+      },
+      {
+        "id": "complication_reserve",
+        "name_en": "The complication reserve",
+        "detail": "Reoperation, extended stay, intensive care, additional imaging, a longer hotel stay, changed flights. A reserve of 30–50 per cent of the procedure cost is not pessimistic; it is the number experienced patients carry.",
+        "source_section": "c4.1"
+      }
+    ],
+    "reserve_percent": {
+      "min": 30,
+      "max": 50,
+      "of": "procedure cost"
+    },
+    "budget_templates": [
+      {
+        "id": "diagnostic_trip",
+        "name_en": "Template A — Diagnostic trip",
+        "duration_days": "7–10",
+        "description": "Outpatient only.",
+        "lines": [
+          {
+            "item": "International department consultations (3–4 visits)",
+            "min_cny": 1500,
+            "max_cny": 4000
+          },
+          {
+            "item": "Imaging and laboratory work",
+            "min_cny": 3000,
+            "max_cny": 12000
+          },
+          {
+            "item": "Interpretation (10 days)",
+            "min_cny": 3000,
+            "max_cny": 8000
+          },
+          {
+            "item": "Accommodation, one person, near hospital",
+            "min_cny": 4000,
+            "max_cny": 12000
+          }
+        ],
+        "typical_total": {
+          "min_cny": 15000,
+          "max_cny": 40000
+        },
+        "source_section": "c4.2"
+      },
+      {
+        "id": "single_elective_procedure",
+        "name_en": "Template B — Single elective procedure",
+        "duration_days": "14–21",
+        "description": "The spread is wide because the category is wide: a cataract operation and a spinal fusion are both 'single elective procedures'. Do not budget from this table without a written estimate for your specific case.",
+        "lines": [
+          {
+            "item": "Diagnostics and pre-operative workup",
+            "min_cny": 4000,
+            "max_cny": 15000
+          },
+          {
+            "item": "Procedure, including consumables",
+            "min_cny": 25000,
+            "max_cny": 150000
+          },
+          {
+            "item": "Ward (7–10 days)",
+            "min_cny": 3000,
+            "max_cny": 30000
+          },
+          {
+            "item": "Discharge medication",
+            "min_cny": 500,
+            "max_cny": 5000
+          },
+          {
+            "item": "Interpretation",
+            "min_cny": 5000,
+            "max_cny": 15000
+          },
+          {
+            "item": "Accommodation and living, two people",
+            "min_cny": 8000,
+            "max_cny": 25000
+          }
+        ],
+        "typical_total": {
+          "min_cny": 45000,
+          "max_cny": 240000
+        },
+        "source_section": "c4.2"
+      },
+      {
+        "id": "oncology_course",
+        "name_en": "Template C — Oncology course",
+        "duration_days": "30–90",
+        "description": "Oncology does not fit a template because the treatment plan changes with the pathology. Costs are dominated by drugs, billed per cycle, and the total depends on how many cycles you complete. Ask for a per-cycle estimate and a plan-level estimate, and expect the second to be wrong.",
+        "lines": [],
+        "typical_total": null,
+        "source_section": "c4.2"
+      },
+      {
+        "id": "health_screening",
+        "name_en": "Template D — Health screening",
+        "duration_days": "3–5",
+        "description": "Executive check-up packages with follow-up for abnormal findings.",
+        "lines": [
+          {
+            "item": "Executive check-up package",
+            "min_cny": 3000,
+            "max_cny": 20000
+          },
+          {
+            "item": "Follow-up consultations for abnormal findings",
+            "min_cny": 500,
+            "max_cny": 3000
+          },
+          {
+            "item": "Interpretation",
+            "min_cny": 1500,
+            "max_cny": 4000
+          }
+        ],
+        "typical_total": {
+          "min_cny": 6000,
+          "max_cny": 28000
+        },
+        "source_section": "c4.2"
+      }
+    ],
+    "line_items": [
+      {
+        "id": "ordinary_registration",
+        "item": "Ordinary registration",
+        "unit": "per visit",
+        "min_cny": 10,
+        "max_cny": 50,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "specialist_registration",
+        "item": "Specialist registration",
+        "unit": "per visit",
+        "min_cny": 50,
+        "max_cny": 300,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "international_department_consultation",
+        "item": "International department consultation",
+        "unit": "per visit",
+        "min_cny": 500,
+        "max_cny": 1500,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "blood_panel",
+        "item": "Blood panel (routine)",
+        "unit": "per test",
+        "min_cny": 200,
+        "max_cny": 800,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "ct",
+        "item": "CT, one region",
+        "unit": "per scan",
+        "min_cny": 300,
+        "max_cny": 1200,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "mri",
+        "item": "MRI, one region",
+        "unit": "per scan",
+        "min_cny": 600,
+        "max_cny": 2000,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "pet_ct",
+        "item": "PET-CT",
+        "unit": "per scan",
+        "min_cny": 7000,
+        "max_cny": 12000,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "ultrasound",
+        "item": "Ultrasound",
+        "unit": "per scan",
+        "min_cny": 150,
+        "max_cny": 500,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "endoscopy",
+        "item": "Endoscopy (diagnostic)",
+        "unit": "per procedure",
+        "min_cny": 800,
+        "max_cny": 3000,
+        "note": "Sedation extra",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "pathology",
+        "item": "Pathology",
+        "unit": "per test",
+        "min_cny": 300,
+        "max_cny": 2000,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "standard_ward",
+        "item": "Standard ward",
+        "unit": "per day",
+        "min_cny": 50,
+        "max_cny": 300,
+        "note": "Multi-bed",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "single_room",
+        "item": "Single room",
+        "unit": "per day",
+        "min_cny": 300,
+        "max_cny": 1200,
+        "note": "Standard ward",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "international_department_room",
+        "item": "International department room",
+        "unit": "per day",
+        "min_cny": 1000,
+        "max_cny": 4000,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "carer",
+        "item": "Carer (护工)",
+        "unit": "per day",
+        "min_cny": 200,
+        "max_cny": 500,
+        "note": "Around-the-clock costs more",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "medical_interpreter",
+        "item": "Medical interpreter",
+        "unit": "per day",
+        "min_cny": 600,
+        "max_cny": 2000,
+        "note": "City-dependent",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "certified_translation",
+        "item": "Certified translation",
+        "unit": "per page",
+        "min_cny": 100,
+        "max_cny": 300,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "ambulance",
+        "item": "Ambulance (urban)",
+        "unit": "per trip",
+        "min_cny": 200,
+        "max_cny": 800,
+        "note": "Plus treatment",
+        "source_section": "c55.1"
+      },
+      {
+        "id": "hotel_near_hospital",
+        "item": "Hotel near hospital",
+        "unit": "per night",
+        "min_cny": 300,
+        "max_cny": 1200,
+        "source_section": "c55.1"
+      },
+      {
+        "id": "serviced_apartment",
+        "item": "Serviced apartment",
+        "unit": "per month",
+        "min_cny": 6000,
+        "max_cny": 20000,
+        "source_section": "c55.1"
+      }
+    ],
+    "deposit_system": {
+      "summary": "Inpatient care runs on prepayment. On admission you pay a deposit (押金, yājīn), typically a fraction of the estimated total. As costs accrue, the ward tracks your balance; when it falls below a threshold you receive a notice to top up, and treatment can be paused if you do not.",
+      "practical_consequences": [
+        "Expect to be asked for money more than once; a single large payment at admission is not how it works",
+        "Keep a payment method that works on the ward, not just at the main cashier",
+        "Ask the ward clerk on day one what the top-up threshold is and how the notice arrives",
+        "Keep every deposit receipt; they are reconciled at discharge and are part of your insurance file"
+      ],
+      "source_section": "c4.3"
+    },
+    "cost_traps": [
+      {
+        "id": "package_excludes_materials",
+        "trap": "The 'package' that excludes materials",
+        "detail": "Ask explicitly whether the figure includes consumables and implants, and at which tier."
+      },
+      {
+        "id": "import_vs_domestic",
+        "trap": "The import-versus-domestic gap",
+        "detail": "For implants and stents the imported version can cost several times the domestic one. Ask for both prices and the clinical reasoning."
+      },
+      {
+        "id": "interpretation_gap",
+        "trap": "The interpretation gap",
+        "detail": "Families assume one interpreter for the consultation covers the stay; ward rounds happen daily and without notice."
+      },
+      {
+        "id": "second_opinion_repetition",
+        "trap": "The second-opinion repetition",
+        "detail": "Arriving without imaging on a disc means paying to repeat it; bring original DICOM files, not screenshots."
+      },
+      {
+        "id": "currency_card_gap",
+        "trap": "The currency and card gap",
+        "detail": "A declined foreign card at the payment window costs a day and a fee."
+      }
+    ],
+    "source_sections": [
+      "c4.1",
+      "c4.2",
+      "c4.3",
+      "c4.4",
+      "c4.5",
+      "c55.1"
+    ]
+  }
+}

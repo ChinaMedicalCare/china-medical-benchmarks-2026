@@ -6,6 +6,8 @@ Open-access reference datasets for **cross-border healthcare coordination in mai
 
 - **Partner Hospital Network (`110` hospitals, `7` joint precision tumour wards)**: Geographic regions across China, verified hospital grades, clinical specialties, precision oncology ward designations, public official websites, switchboards, and WGS-84 coordinates (where verified; unverified fields are marked `"Contact to confirm"`).
 - **2026 4-Tier Medical Cost Benchmarks (`10` common procedures across 4 tiers)**: Published standard public ceilings in Beijing, Shanghai, Guangzhou, and Shenzhen vs. indicative VIP wing, International Medical Center (IMC), and Private International hospital price bands in CNY (1 USD ≈ 6.7 RMB reference scale only).
+- **Precision Oncology Tumour Model Platforms (`4` platforms)** & **Medical Dossier Checklists (`4` scenarios)**: Synced directly from the live MCP server data source.
+- **Structured Guide Reference Facts (`7` JSON tables)**: Extracted structured facts covering hospital categories, city profiles, budget templates, support services, S1/S2/L/M visa routes, medication customs rules, and content freshness dates. *(Note: the full prose of the published book "Treating in China" is intentionally excluded.)*
 - **Primary Regulatory Sources (`14` official citations)**: Direct links to NHSA, NHC, NMPA, NIA, State Council, and municipal Medical Insurance Bureau portals.
 
 ## Files
@@ -16,9 +18,20 @@ Open-access reference datasets for **cross-border healthcare coordination in mai
 | `data/hospitals_china_partner_network.json` | JSON | Machine-readable hospital profiles + metadata |
 | `data/medical_cost_benchmarks_4tier_2026.csv` | CSV (RFC 4180) | 10 procedure benchmarks across 4 tiers (2026) |
 | `data/medical_cost_benchmarks_4tier_2026.json` | JSON | Full multilingual procedure benchmarks + companion costs |
+| `data/precision_oncology_platforms.json` | JSON | 4 ex-vivo/in-vivo precision oncology tumour model platforms |
+| `data/oncology_dossier_checklists.json` | JSON | 4 multilingual medical dossier readiness checklists |
+| `data/guide_structured/hospital_types.json` | JSON | Five hospital categories & verification checklist |
+| `data/guide_structured/city_profiles.json` | JSON | Medical profiles of major Chinese destination cities |
+| `data/guide_structured/cost_lines_and_templates.json` | JSON | Seven cost lines & episode budget templates |
+| `data/guide_structured/support_services.json` | JSON | Interpreter, translation, carer, accommodation & transport guidance |
+| `data/guide_structured/visa_routes.json` | JSON | S1/S2/L/M/visa-free routes, document sets & companion rules |
+| `data/guide_structured/medication_customs_rules.json` | JSON | Customs & regulatory rules for personal medications |
+| `data/guide_structured/content_freshness.json` | JSON | Module-level verification & review schedule metadata |
 | `sources/primary_regulatory_sources.csv` | CSV | Government policy & pricing bureau URLs |
 | `schema/hospitals.schema.json` | JSON Schema | Validation schema for hospital dataset |
 | `schema/cost-benchmarks.schema.json` | JSON Schema | Validation schema for 4-tier cost dataset |
+| `schema/platforms.schema.json` | JSON Schema | Validation schema for precision oncology platforms dataset |
+| `schema/dossier-checklists.schema.json` | JSON Schema | Validation schema for dossier checklists dataset |
 
 ## Live API & Website Endpoints
 

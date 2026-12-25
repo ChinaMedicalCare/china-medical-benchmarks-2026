@@ -1,0 +1,205 @@
+{
+  "dataset": "china-hospital-categories",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/guide/treating-in-china-book",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-12-18",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "version": "2026-10",
+    "note": "This book describes hospital categories, not named institutions. It deliberately names no hospital as a recommendation and publishes no institutional directory. Use these categories to decide which queue you want, then verify a specific institution with the checklist below.",
+    "selection_order": [
+      "Do you already have a diagnosis? If not, start at the international department of a public tertiary hospital, where diagnostics and a specialist opinion can happen in one place within a week.",
+      "Is the procedure complex or high-risk? If yes, choose a public tertiary hospital or a specialty centre regardless of comfort; add a private room if available.",
+      "Will your insurer direct-bill? Check first: if only a foreign-invested hospital is in network, that decides the question.",
+      "Can you tolerate the standard ward physically and emotionally? If not, budget for the international department throughout and expect to pay two to five times the public price."
+    ],
+    "types": [
+      {
+        "id": "public_tertiary",
+        "name_en": "Public tertiary hospital, standard outpatient",
+        "name_cn": "公立三级甲等医院普通门诊",
+        "summary": "The backbone of the system: large teaching hospitals graded by the health authority, with the highest grade being tertiary A (三级甲等, 3A).",
+        "what_you_get": [
+          "Genuine specialist depth and high surgical volume",
+          "Low prices by international standards",
+          "Same-day diagnostics"
+        ],
+        "what_you_pay_in": [
+          "Time and queueing",
+          "Chinese-only signage",
+          "Six-minute consultations",
+          "Multi-bed wards",
+          "A registration system that assumes a Chinese phone number and a Chinese payment app"
+        ],
+        "best_for": [
+          "Patients with a confirmed diagnosis who need an operation",
+          "Patients who have arranged interpretation and a local fixer of some kind"
+        ],
+        "price_level": "Lowest of the five categories; public standard rates.",
+        "english_support": "Limited outside international departments; assume Chinese only.",
+        "source_sections": [
+          "c2.1",
+          "c2.6"
+        ]
+      },
+      {
+        "id": "international_department",
+        "name_en": "International department (国际部) of a public hospital",
+        "name_cn": "公立医院国际部",
+        "summary": "A separate floor, wing or building inside a public tertiary hospital with its own registration desk, consulting rooms and price list, typically two to five times the standard rate. The doctors are usually the same consultants who work the standard clinics.",
+        "what_you_get": [
+          "Appointments within days rather than weeks",
+          "20–40 minute consultations",
+          "English-speaking staff, variable but usually present",
+          "Single rooms and quieter waiting areas",
+          "Help with paperwork, registration, payment and scheduling"
+        ],
+        "what_you_do_not_get": [
+          "Different medicine: the operation is the same operation, often by the same surgeon",
+          "Priority everywhere: imaging and laboratory queues are shared",
+          "Automatic insurance direct billing; check separately"
+        ],
+        "best_for": [
+          "The first visit when there is no diagnosis",
+          "Patients with no Chinese and no companion who does",
+          "Complex decisions with real alternatives",
+          "Short trips where buying speed is buying the trip"
+        ],
+        "price_level": "Typically two to five times the standard public rate.",
+        "english_support": "Usually present; depth varies.",
+        "source_sections": [
+          "c2.2",
+          "c2.6",
+          "c20.1",
+          "c20.2",
+          "c20.3",
+          "c20.4",
+          "c20.5"
+        ]
+      },
+      {
+        "id": "foreign_invested",
+        "name_en": "Foreign-invested or international-standard private hospital",
+        "name_cn": "外资或国际标准私立医院",
+        "summary": "Standalone hospitals built to Western operating assumptions: appointment-based, English-first, private rooms as standard, itemised billing designed for insurers.",
+        "what_you_get": [
+          "The closest thing to a European or North American private hospital experience",
+          "Direct billing with major international insurers is common",
+          "High nursing ratios",
+          "Family can stay"
+        ],
+        "what_you_pay_in": [
+          "A price level five to fifteen times the public standard rate",
+          "Clinical depth varies enormously: some are excellent for primary care, elective surgery and obstetrics; very few match a top public tertiary centre for complex oncology or rare surgery"
+        ],
+        "best_for": [
+          "Straightforward procedures",
+          "Patients who cannot tolerate the public-hospital environment",
+          "Anyone whose insurer will only direct-bill at these facilities"
+        ],
+        "price_level": "Five to fifteen times the public standard rate.",
+        "english_support": "English-first.",
+        "source_sections": [
+          "c2.3",
+          "c2.6"
+        ]
+      },
+      {
+        "id": "specialty_centre",
+        "name_en": "Specialty centre",
+        "name_cn": "专科中心",
+        "summary": "Standalone centres for one thing: a cancer hospital, an eye hospital, an orthopaedic hospital, a dental group, a fertility centre. Often public, often with their own registration channels that bypass the general hospital crush.",
+        "what_you_get": [
+          "Deep focus and high volume in one procedure",
+          "Staff who have seen your problem hundreds of times this year"
+        ],
+        "what_you_pay_in": [
+          "Narrowness: a specialty centre will rarely tell you that your problem belongs to a different specialty",
+          "You must bring your own second opinion"
+        ],
+        "best_for": [
+          "A defined problem in the centre's field",
+          "Complex or high-risk surgery where depth matters more than comfort"
+        ],
+        "price_level": "Varies; often public rates.",
+        "english_support": "Varies; often limited outside international departments.",
+        "source_sections": [
+          "c2.4",
+          "c2.6"
+        ]
+      },
+      {
+        "id": "tcm_institution",
+        "name_en": "Traditional Chinese Medicine institution",
+        "name_cn": "中医机构",
+        "summary": "Public TCM hospitals, TCM departments inside general hospitals, and a large private sector of variable quality. Regulated at the top, unregulated at the bottom.",
+        "what_you_get": [
+          "Acupuncture, tuina manipulative therapy and herbal prescribing inside licensed hospitals",
+          "Access to TCM as part of the mainstream system, not an adjacent one"
+        ],
+        "what_you_pay_in": [
+          "Quality varies widely in the private sector",
+          "Herbal prescriptions must be disclosed to your other doctors because interactions are real"
+        ],
+        "best_for": [
+          "Patients specifically seeking regulated TCM",
+          "Herbal dispensing from a hospital pharmacy rather than a market"
+        ],
+        "price_level": "Varies; public TCM hospitals are usually inexpensive.",
+        "english_support": "Limited; often none.",
+        "source_sections": [
+          "c2.5",
+          "c23.5"
+        ]
+      }
+    ],
+    "verification_checklist": {
+      "note": "Verify three things before money moves: the institution's licence and grade, the doctor's certificate and registered site, and whether there is a real anaesthesia and intensive-care capability behind the surgeon. Everything else is marketing.",
+      "items": [
+        {
+          "id": "hospital_licence",
+          "question": "Is the hospital licensed, and licensed for what you need?",
+          "what_to_ask": "The hospital's full registered name (not its brand name), its grade, and a permitted scope that includes your specialty. The licence is 医疗机构执业许可证, issued by the local health commission.",
+          "red_flag": "Any institution that will not give you its registered name is not a candidate."
+        },
+        {
+          "id": "doctor_certificate",
+          "question": "Does the doctor hold a practising certificate, and is it at that hospital?",
+          "what_to_ask": "Ask the clinic, in writing, for the doctor's registration number and the site where it is registered. Multi-site registration (多点执业) is legal, but the secondary site must be registered.",
+          "red_flag": "A certificate with the hospital name covered, or a visiting arrangement that is informal or expired."
+        },
+        {
+          "id": "surgical_capability",
+          "question": "Is the institution's surgical and anaesthesia capability real?",
+          "what_to_ask": "Is there a staff anaesthesiologist on site, a blood bank agreement, an ICU, and what is the escalation route if something goes wrong at 2 a.m.?",
+          "red_flag": "No anaesthetist on site for anything involving general anaesthesia or significant bleeding risk."
+        },
+        {
+          "id": "accreditation",
+          "question": "Are the international credentials what they claim?",
+          "what_to_ask": "Ask for the certificate, check the issuing body, and check the expiry date.",
+          "red_flag": "Self-awarded or expired accreditation claims."
+        }
+      ],
+      "dangerous_signals": [
+        "A quoted success rate or specific percentage outcome before anyone has seen your records",
+        "A package price bundling surgery, hotel and interpretation into one non-refundable payment",
+        "Reluctance to provide the hospital's registered name or to let you contact the hospital directly",
+        "Communication only on WhatsApp or WeChat with no institutional email domain",
+        "A 'green channel' described as exclusive access",
+        "Pressure to decide within days tied to an expiring discount",
+        "No physical address, or an address that maps to an office building rather than a hospital",
+        "Any offer to arrange an organ transplant for a foreigner on a commercial basis; this is illegal in China"
+      ],
+      "source_sections": [
+        "c3.1",
+        "c3.2",
+        "c3.3"
+      ]
+    }
+  }
+}

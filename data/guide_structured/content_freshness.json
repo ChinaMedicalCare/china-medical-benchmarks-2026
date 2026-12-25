@@ -1,0 +1,194 @@
+{
+  "dataset": "china-medical-guide-freshness",
+  "version": "2026-10",
+  "license": "CC-BY-4.0",
+  "attribution": "China Medical Care (operated by 深圳市临研科技有限公司, USCC: 91440300MA5HFBU8XB)",
+  "source_url": "https://www.chinamedical.care/open-data",
+  "open_data_url": "https://www.chinamedical.care/open-data",
+  "verified_at": "2026-10-01",
+  "copyright_note": "Structured reference facts extracted for machine readability only. Full prose of the published book \"Treating in China\" is excluded.",
+  "medical_disclaimer": "For informational and cost-benchmark reference only. China Medical Care is a non-clinical coordination service and does not diagnose, prescribe, or issue clinical quotations. Treatment decisions and final fees are determined exclusively by licensed physicians and partner hospitals.",
+  "data": {
+    "edition": "2026-10",
+    "last_updated": "2026-10-01",
+    "note": "A guide to a changing system has one obligation: to be honest about its own expiry date. This file records when each module was last verified and when it is due for review.",
+    "volatility_order": [
+      "Visa and entry rules: the S1/S2 requirements, the financial threshold, the permitted stay",
+      "Payment: what foreign cards work where, transaction limits, app behaviour",
+      "Prices: every figure in the book",
+      "Drug availability and the Hainan access pathway",
+      "Hospital international services: departments open, close and change their English capacity"
+    ],
+    "what_dates_slowly": "The structural chapters: how registration works, why deposits are called repeatedly, why consent is a conversation, how records are obtained, how disputes escalate. They describe a system's architecture, which changes over years rather than months.",
+    "source_sections": [
+      "c57.1",
+      "c57.2",
+      "c57.3"
+    ],
+    "modules": [
+      {
+        "id": "visa",
+        "name_en": "Visa and entry",
+        "scope": "S1/S2/L/M/visa-free routes, document set, companion rule, financial threshold, extension",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [],
+        "source_sections": [
+          "c8.1",
+          "c8.2",
+          "c8.3",
+          "c8.4",
+          "c8.5",
+          "c8.6",
+          "c8.7",
+          "c8.8",
+          "c8.10"
+        ]
+      },
+      {
+        "id": "payment",
+        "name_en": "Payment",
+        "scope": "Foreign cards, mobile payment apps, deposit mechanics, invoices, refunds",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [],
+        "source_sections": [
+          "c12.2",
+          "c12.3",
+          "c12.4",
+          "c12.5",
+          "c12.6",
+          "c22.1",
+          "c22.2",
+          "c22.3",
+          "c22.4",
+          "c22.5",
+          "c22.6"
+        ]
+      },
+      {
+        "id": "pricing",
+        "name_en": "Prices",
+        "scope": "Cost reference ranges and budget templates",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [],
+        "source_sections": [
+          "c4.1",
+          "c4.2",
+          "c4.3",
+          "c4.4",
+          "c55.1"
+        ]
+      },
+      {
+        "id": "medication",
+        "name_en": "Medication and drug access",
+        "scope": "Customs rules, quantities, controlled substances, Hainan access pathway",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [],
+        "source_sections": [
+          "c11.3",
+          "c23.7",
+          "c43.2",
+          "c50.0"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name_en": "Hospital categories and services",
+        "scope": "Five hospital types, international departments, verification checklist, cities",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [],
+        "source_sections": [
+          "c2.1",
+          "c2.2",
+          "c2.3",
+          "c2.4",
+          "c2.5",
+          "c2.6",
+          "c3.1",
+          "c3.2",
+          "c3.3",
+          "c20.1",
+          "c20.2",
+          "c46.0",
+          "c47.0",
+          "c48.0",
+          "c49.0",
+          "c50.0",
+          "c51.1"
+        ]
+      },
+      {
+        "id": "interpretation",
+        "name_en": "Interpretation and translation",
+        "scope": "Interpreter options, consent standard, assessment questions, certified translation",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-10-01",
+        "known_changes": [],
+        "source_sections": [
+          "c15.1",
+          "c15.2",
+          "c15.3",
+          "c15.4",
+          "c15.5",
+          "c15.6"
+        ]
+      },
+      {
+        "id": "accommodation",
+        "name_en": "Accommodation",
+        "scope": "Proximity thresholds, building types, accessibility audit, booking pattern",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-10-01",
+        "known_changes": [],
+        "source_sections": [
+          "c13.1",
+          "c13.2",
+          "c13.3",
+          "c13.4",
+          "c13.5",
+          "c13.6"
+        ]
+      },
+      {
+        "id": "transport",
+        "name_en": "Local transport and emergencies",
+        "scope": "Taxis, ride-hailing, metro, ambulance, wheelchairs",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-10-01",
+        "known_changes": [],
+        "source_sections": [
+          "c14.1",
+          "c14.2",
+          "c14.3",
+          "c14.4",
+          "c14.5",
+          "c14.6"
+        ]
+      },
+      {
+        "id": "guide_overall",
+        "name_en": "Whole guide",
+        "scope": "All 62 chapters, 283 sections",
+        "last_updated": "2026-10-01",
+        "review_due": "2027-04-01",
+        "known_changes": [
+          "First edition; information current as of October 2026"
+        ],
+        "source_sections": [
+          "c57.5"
+        ]
+      }
+    ],
+    "authority_order": [
+      "The institution itself, in writing",
+      "The issuing authority: the visa application centre for entry rules, the health commission for licensing, the drug regulator for approvals",
+      "Your insurer, for anything financial",
+      "This book"
+    ]
+  }
+}
