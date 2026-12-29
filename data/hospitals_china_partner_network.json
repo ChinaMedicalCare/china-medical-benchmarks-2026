@@ -397,7 +397,7 @@
       "ward_type": "None",
       "ward_opened_at": "",
       "specialties_en": [
-        "Oncology (national key clinical specialty)",
+        "Oncology",
         "Radiation Oncology",
         "Hepatobiliary & Pancreatic Surgery",
         "Breast Surgery",
@@ -437,9 +437,9 @@
       "ward_type": "None",
       "ward_opened_at": "",
       "specialties_en": [
-        "Oncology (national key clinical specialty)",
-        "Thoracic Surgery (national key clinical specialty)",
-        "Gastrointestinal Surgery (national key clinical specialty)",
+        "Oncology",
+        "Thoracic Surgery",
+        "Gastrointestinal Surgery",
         "Breast Surgery",
         "Radiation Oncology"
       ],
@@ -477,7 +477,7 @@
       "ward_type": "None",
       "ward_opened_at": "",
       "specialties_en": [
-        "Oncology (national key clinical specialty)",
+        "Oncology",
         "Medical Oncology",
         "Radiation Oncology",
         "Thoracic Surgery",
@@ -597,8 +597,8 @@
       "ward_type": "None",
       "ward_opened_at": "",
       "specialties_en": [
-        "Medical Oncology (national key clinical specialty)",
-        "Surgical Oncology (national key clinical specialty)",
+        "Medical Oncology",
+        "Surgical Oncology",
         "Cardiology",
         "Urology",
         "Organ Transplantation"
@@ -636,8 +636,8 @@
       "ward_type": "None",
       "ward_opened_at": "",
       "specialties_en": [
-        "Oncology (national key clinical specialty)",
-        "Geriatrics (national key clinical specialty)",
+        "Oncology",
+        "Geriatrics",
         "Urology",
         "Nuclear Medicine"
       ],
