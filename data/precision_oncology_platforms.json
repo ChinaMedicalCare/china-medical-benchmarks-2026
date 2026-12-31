@@ -19,7 +19,8 @@
         "ar": "نموذج SZC mini للأورام",
         "ru": "Опухолевая модель SZC mini",
         "id": "Model Tumor SZC mini",
-        "vi": "Mô hình Khối u SZC mini"
+        "vi": "Mô hình Khối u SZC mini",
+        "ms": "Model Tumor SZC mini"
       },
       "brief": {
         "en": "High throughput, fast model build-out and low cost per assay.",
@@ -27,7 +28,8 @@
         "ar": "إنتاجية عالية وسرعة في بناء النموذج وتكلفة منخفضة لكل فحص.",
         "ru": "Высокая производительность, быстрое создание модели и низкая стоимость одного исследования.",
         "id": "Throughput tinggi, pembuatan model cepat, dan biaya rendah per pengujian.",
-        "vi": "Thông lượng cao, dựng mô hình nhanh và chi phí thấp cho mỗi lần xét nghiệm."
+        "vi": "Thông lượng cao, dựng mô hình nhanh và chi phí thấp cho mỗi lần xét nghiệm.",
+        "ms": "Daya pemprosesan tinggi, pembinaan model pantas dan kos rendah bagi setiap ujian."
       },
       "model_type": "in-vitro",
       "advantages": {
@@ -60,6 +62,11 @@
           "Thông lượng cao",
           "Dựng mô hình nhanh",
           "Chi phí thấp cho mỗi lần xét nghiệm"
+        ],
+        "ms": [
+          "Daya pemprosesan tinggi",
+          "Pembinaan model pantas",
+          "Kos rendah bagi setiap ujian"
         ]
       },
       "applicable_scope": {
@@ -68,7 +75,8 @@
         "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة",
         "ru": "Химиотерапевтические и таргетные препараты",
         "id": "Obat kemoterapi dan terapi target",
-        "vi": "Thuốc hóa trị và thuốc nhắm trúng đích"
+        "vi": "Thuốc hóa trị và thuốc nhắm trúng đích",
+        "ms": "Ubat kemoterapi dan terapi sasaran"
       },
       "related_products": [
         "P01",
@@ -86,7 +94,8 @@
         "ar": "نموذج ثلاثي الأبعاد للأورام بالطباعة الحيوية (عُضيّات PDO)",
         "ru": "Опухолевый органоид, созданный методом 3D-биопечати (PDO)",
         "id": "Organoid Tumor Bioprinting 3D (PDO)",
-        "vi": "Organoid Khối u In sinh học 3D (PDO)"
+        "vi": "Organoid Khối u In sinh học 3D (PDO)",
+        "ms": "Organoid Tumor Pencetakan Bio 3D (PDO)"
       },
       "brief": {
         "en": "Fast build-out, suitable for all solid tumour types.",
@@ -94,7 +103,8 @@
         "ar": "سرعة في بناء النموذج، ويصلح لجميع أنواع الأورام الصلبة.",
         "ru": "Быстрое создание модели, подходит для всех типов солидных опухолей.",
         "id": "Pembuatan cepat, cocok untuk semua jenis tumor padat.",
-        "vi": "Dựng mô hình nhanh, phù hợp cho mọi loại khối u đặc."
+        "vi": "Dựng mô hình nhanh, phù hợp cho mọi loại khối u đặc.",
+        "ms": "Pembinaan pantas, sesuai untuk semua jenis tumor pepejal."
       },
       "model_type": "in-vitro",
       "advantages": {
@@ -121,6 +131,10 @@
         "vi": [
           "Dựng mô hình nhanh",
           "In sinh học 3D"
+        ],
+        "ms": [
+          "Pembinaan pantas",
+          "Pencetakan bio 3D"
         ]
       },
       "applicable_scope": {
@@ -129,7 +143,8 @@
         "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة",
         "ru": "Химиотерапевтические и таргетные препараты",
         "id": "Obat kemoterapi dan terapi target",
-        "vi": "Thuốc hóa trị và thuốc nhắm trúng đích"
+        "vi": "Thuốc hóa trị và thuốc nhắm trúng đích",
+        "ms": "Ubat kemoterapi dan terapi sasaran"
       },
       "related_products": [
         "P02",
@@ -147,7 +162,8 @@
         "ar": "نموذج PDX الفأري بالطباعة الحيوية ثلاثية الأبعاد",
         "ru": "PDX-модель на мышах, созданная методом 3D-биопечати",
         "id": "Model Tikus PDX Bioprinting 3D",
-        "vi": "Mô hình Chuột PDX In sinh học 3D"
+        "vi": "Mô hình Chuột PDX In sinh học 3D",
+        "ms": "Model Tikus PDX Pencetakan Bio 3D"
       },
       "brief": {
         "en": "In-vivo validation platform with fast build-out.",
@@ -155,7 +171,8 @@
         "ar": "منصة تحقّق داخل الجسم مع سرعة في بناء النموذج.",
         "ru": "Платформа валидации in vivo с быстрым созданием модели.",
         "id": "Platform validasi in-vivo dengan pembuatan model yang cepat.",
-        "vi": "Nền tảng xác thực in-vivo với tốc độ dựng mô hình nhanh."
+        "vi": "Nền tảng xác thực in-vivo với tốc độ dựng mô hình nhanh.",
+        "ms": "Platform pengesahan in-vivo dengan pembinaan model yang pantas."
       },
       "model_type": "in-vivo",
       "advantages": {
@@ -182,6 +199,10 @@
         "vi": [
           "Dựng mô hình nhanh",
           "Xác thực in-vivo"
+        ],
+        "ms": [
+          "Pembinaan pantas",
+          "Pengesahan in-vivo"
         ]
       },
       "applicable_scope": {
@@ -190,7 +211,8 @@
         "ar": "أدوية العلاج الكيميائي، الأدوية المستهدفة، مثبّطات المناعة",
         "ru": "Химиотерапевтические, таргетные препараты и иммуносупрессанты",
         "id": "Kemoterapi, terapi target, dan imunosupresan",
-        "vi": "Thuốc hóa trị, thuốc nhắm trúng đích và thuốc ức chế miễn dịch"
+        "vi": "Thuốc hóa trị, thuốc nhắm trúng đích và thuốc ức chế miễn dịch",
+        "ms": "Ubat kemoterapi, terapi sasaran dan imunosupresan"
       },
       "related_products": [
         "S03"
@@ -207,7 +229,8 @@
         "ar": "نموذج PDX الفأري المُؤنسَن مناعيًا",
         "ru": "Гуманизированная иммунная PDX-модель на мышах",
         "id": "Model Tikus PDX Imun Humanisasi",
-        "vi": "Mô hình Chuột PDX Miễn dịch Nhân hóa"
+        "vi": "Mô hình Chuột PDX Miễn dịch Nhân hóa",
+        "ms": "Model Tikus PDX Imun Dimanusiakan"
       },
       "brief": {
         "en": "Designed for immunotherapy and immune cell therapy evaluation.",
@@ -215,7 +238,8 @@
         "ar": "مخصّص لتقييم أدوية العلاج المناعي والعلاج بالخلايا المناعية.",
         "ru": "Предназначена для оценки иммунотерапии и терапии иммунными клетками.",
         "id": "Dirancang untuk evaluasi imunoterapi dan terapi sel imun.",
-        "vi": "Được thiết kế để đánh giá thuốc miễn dịch và liệu pháp tế bào miễn dịch."
+        "vi": "Được thiết kế để đánh giá thuốc miễn dịch và liệu pháp tế bào miễn dịch.",
+        "ms": "Direka untuk penilaian imunoterapi dan terapi sel imun."
       },
       "model_type": "in-vivo",
       "advantages": {
@@ -236,6 +260,9 @@
         ],
         "vi": [
           "Phù hợp đánh giá liệu pháp miễn dịch"
+        ],
+        "ms": [
+          "Direka untuk penilaian imunoterapi"
         ]
       },
       "applicable_scope": {
@@ -244,7 +271,8 @@
         "ar": "مثبّطات المناعة، العلاج بالخلايا المناعية",
         "ru": "Иммуносупрессанты и терапия иммунными клетками",
         "id": "Imunosupresan dan terapi sel imun",
-        "vi": "Thuốc ức chế miễn dịch và liệu pháp tế bào miễn dịch"
+        "vi": "Thuốc ức chế miễn dịch và liệu pháp tế bào miễn dịch",
+        "ms": "Imunosupresan dan terapi sel imun"
       },
       "related_products": [
         "S04",
